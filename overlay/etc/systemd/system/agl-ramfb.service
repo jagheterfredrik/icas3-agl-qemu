@@ -1,0 +1,10 @@
+[Unit]
+Description=QEMU ramfb framebuffer (/dev/fb0)
+DefaultDependencies=no
+After=systemd-udevd.service
+ConditionPathExists=/usr/lib/qemu/agl_ramfb.ko
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/sbin/insmod /usr/lib/qemu/agl_ramfb.ko

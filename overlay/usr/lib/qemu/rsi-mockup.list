@@ -1,0 +1,132 @@
+# RSI services rsi-mockup serves under QEMU, as {service_name}[:{categories}]
+# (see rsi-mockup-prework.sh): every service the firmware has a spec for,
+# except
+#   - the ones other guest processes serve: cdn hmiintegration input
+#     inputcontrol notificationmanager parking phonemecontentnetwork radio
+#     sourcemanager (viwics serves hvac, lighting, window and others with no
+#     data, so it's masked and they're served here)
+#   - webappmanagement (webappmgr's), and FactoryReset factoryresetcontroller
+#     softwareupdate, which nothing should act on
+#   - backendjobs: rsi-mockup can't parse its spec ("Syntax error") and exits.
+# Elements come from /lge/app_ro/sai/mockup/<name>/<resource>.json:
+#   - overlay/lge/app_ro/sai/mockup/: hand-written (vehicledynamics: power
+#     state "on", ignition and key contact on, the rest empty so no door,
+#     theft protection or power event shows up)
+#     displaycontrol: a display configuration without activeRGBColor. The
+#     HMI takes that as the ambient light colour for its accents and keeps
+#     it across boots; the spec's example, rgba(25,9,19,0.4), turns the blue
+#     to a dark magenta.
+#   - build/overlay/...: from mockup/fixtures (ICAS3 Car-App SDK emulator), by
+#     tools/gen-mockup.py (hvac, Time, ChargingManagementCore, ...)
+# Resources without a file get elements generated from the spec.
+# language is needed to draw at all: the initial skin change waits for it.
+# Time is kept current by qemu-clock.sh.
+acc:car
+addressbook:system
+apnmanagement:communication
+AudioInformation:mixer
+audiomanagement:system
+auth:system
+AuthenticTime:system
+awv:car
+basicphonecall:system
+BluetoothConnectionManager:system
+bluetoothmessageaccess:system
+browser:system
+callservices:system
+capabilitiesmanagement:system
+carbody:car
+carglobal:system
+ChargingManagementCore:charging
+ChargingManagementExtended:charging
+charisma:system
+clampcontrol:system
+CruiseControl:system
+damper:system
+DiagnosisValues:system
+digitalkey:system
+displaycontrol:system
+displaymanagement:system
+DisplaySpeed:system
+displaytelltales:system
+distance:system
+driveperformance:car
+driverassistance:system
+driverassistantfunctionselection:system
+drivernotification:car
+drivingrange:car
+drivingstate:system
+efficiencyassist:system
+emergencywarning:system
+energystorage:system
+externalplaces:system
+functionondemand:system
+guidance:system
+HeadUpDisplay:system
+homeview:system
+hvac:system
+immobilizer:system
+infotainmentrecorder:medialibrary
+IntentBroker:system
+laneassist:system
+language:system
+lighting:system
+Maintenance:system
+maprenderer:system
+mirror:system
+mobiledevicepairing:system
+mobiledevicewirelesscharging:system
+navdata:system
+navsystem:system
+nfcinfotainment:system
+onlinekvs:communication
+onlineregistration:system
+onlinestate:communication
+ownerverification:system
+PduReceiverFas:system
+persistence:system
+phone:system
+phoneconnectionmanager:system
+places:system
+platformmonitor:system
+PlugAndChargeCertificateAdministration:charging
+Powertrain:system
+privacysetup:system
+psodataexchange:system
+RollingAbility:system
+routebasedconsumption:system
+routing:system
+safetybeltwarning:system
+sdars:system
+servicemanagement:communication
+simplenavigation:navigation
+smartchargingstatistic:charging
+smartchargingtariff:charging
+smartlight:system
+smartphoneintegration:system
+speechactivationcontroller:system
+speechrecognition:system
+television:system
+televisioncontent:system
+televisionplayback:system
+Temperature:system
+Time:system
+tokenmanagement:system
+TraceConfiguration:system
+traffic:system
+TravelAssist:navigation
+TripComputer:system
+tripview:system
+tts:system
+UnitMaster:system
+userimages:auth
+UserLogin:system
+usermanagement:system
+vehicledynamics:car
+vehicleinformation:system
+VehicleLanguage:system
+velocitythreshold:system
+waveplayer:system
+WePark:system
+wifi:communication
+window:system

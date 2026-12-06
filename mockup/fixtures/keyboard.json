@@ -1,0 +1,11 @@
+{
+  "services": {
+    "browser": {
+      "engines": [{"id": "eng", "name": "webengine", "acceptLanguages": "en-GB,en"}],
+      "instances": [{"id": "we-emu", "name": "emulator", "url": "", "pageTitle": "", "browserState": "complete",
+        "instanceState": "visible", "viewportWidth": 1560, "viewportHeight": 700}],
+      "spellers": [],
+      "matchlists": []
+    }
+  }
+}

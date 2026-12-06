@@ -1,0 +1,85 @@
+{
+  "services": {
+    "vehicleinformation": {
+      "vehicleData": [{"id": "vd", "name": "vehicleData", "vehicleIdentificationNumber": "WVWZZZE1ZPP000042",
+        "vehicleType": "ID.4", "keyState": ["ignition"],
+        "steering": "/vehicleinformation/switchIndications/steering",
+        "valetParking": "/vehicleinformation/switchIndications/valet"}],
+      "switchIndications": [
+        {"id": "steering", "name": "steering", "switchValue": "lefthand", "switchValueConfiguration": ["lefthand", "righthand"]},
+        {"id": "valet", "name": "valetParking", "switchValue": "inactive", "switchValueConfiguration": ["active", "inactive"]}]
+    },
+    "drivingstate": {
+      "vehicleDynamics": [{"id": "dyn", "name": "vehicleDynamics", "vehicleIsStandingStill": true,
+        "parkingBrake": "/drivingstate/switchIndications/epb"}],
+      "vehicleDrivings": [{"id": "drv", "name": "vehicleDriving", "parkingBrake": "/drivingstate/switchIndications/epb"}],
+      "switchIndications": [{"id": "epb", "name": "parkingBrake", "switchValue": "on"}]
+    },
+    "DisplaySpeed": {
+      "speeds": [{"id": "v1", "name": "velocityPrimary", "type": "velocityPrimary", "currentValue": 0, "unit": "kmPerHour"}],
+      "speedBlockings": [
+        {"id": "ddp-mod", "name": "driverDistractionPreventionModerate", "type": "driverDistractionPreventionModerate", "isActivated": false},
+        {"id": "ddp-strict", "name": "driverDistractionPreventionStrict", "type": "driverDistractionPreventionStrict", "isActivated": false}],
+      "speedWarnings": [{"id": "winter", "name": "winterTireWarning", "type": "winterTireWarning", "isActivated": false,
+        "threshold": 160, "minValue": 60, "maxValue": 240, "unit": "kmPerHour"}]
+    },
+    "Distance": {
+      "distances": [
+        {"id": "odo-user", "name": "totalDistanceUserUnit", "distanceName": "totalDistanceUserUnit", "currentValue": 18453, "unit": "km"},
+        {"id": "odo-km", "name": "totalDistanceKilometer", "distanceName": "totalDistanceKilometer", "currentValue": 18453, "unit": "km"}]
+    },
+    "Temperature": {
+      "temperatures": [
+        {"id": "out-c", "name": "outsideTemperatureFilteredCelsius", "type": "outsideTemperatureFilteredCelsius", "curentValue": 12.5, "unit": "C", "isValueInvalid": false},
+        {"id": "out-user", "name": "outsideTemperatureFilteredUserUnit", "type": "outsideTemperatureFilteredUserUnit", "curentValue": 12.5, "unit": "C", "isValueInvalid": false}]
+    },
+    "DrivingRange": {
+      "ranges": [
+        {"id": "rng-primary", "name": "PrimaryRange", "type": "PrimaryRange", "engineType": "electric", "valueType": "PhysicalValue", "physicalValue": 362, "unit": "km"},
+        {"id": "rng-total", "name": "TotalRange", "type": "TotalRange", "engineType": "electric", "valueType": "PhysicalValue", "physicalValue": 362, "unit": "km"},
+        {"id": "rng-max", "name": "PrimaryMaxRange", "type": "PrimaryMaxRange", "engineType": "electric", "valueType": "PhysicalValue", "physicalValue": 489, "unit": "km"}]
+    },
+    "TripComputer": {
+      "statistics": [
+        {"id": "st-short", "name": "statShort", "period": "statShort", "resetDate": "2026-10-24", "resetTime": "08:02:11.000+02:00",
+         "distance": "/TripComputer/valueIndications/short-d", "duration": "/TripComputer/valueIndications/short-t",
+         "averageVehicleSpeed": "/TripComputer/valueIndications/short-s", "averageConsumptionElectric": "/TripComputer/valueIndications/short-c"},
+        {"id": "st-long", "name": "statLong", "period": "statLong", "resetDate": "2026-09-01", "resetTime": "07:30:00.000+02:00",
+         "distance": "/TripComputer/valueIndications/long-d", "duration": "/TripComputer/valueIndications/long-t",
+         "averageVehicleSpeed": "/TripComputer/valueIndications/long-s", "averageConsumptionElectric": "/TripComputer/valueIndications/long-c"}],
+      "valueIndications": [
+        {"id": "short-d", "name": "distance", "type": "distance", "currentValue": 42.7, "unitDistance": "km"},
+        {"id": "short-t", "name": "duration", "type": "duration", "currentValue": 51, "unitDuration": "minute"},
+        {"id": "short-s", "name": "speed", "type": "speed", "currentValue": 50, "unitSpeed": "kmPerHour"},
+        {"id": "short-c", "name": "averageConsumption", "type": "averageConsumption", "currentValue": 17.3, "unitConsumptionElectric": "kWhPer100Km"},
+        {"id": "long-d", "name": "distance", "type": "distance", "currentValue": 1834.2, "unitDistance": "km"},
+        {"id": "long-t", "name": "duration", "type": "duration", "currentValue": 2210, "unitDuration": "minute"},
+        {"id": "long-s", "name": "speed", "type": "speed", "currentValue": 49.8, "unitSpeed": "kmPerHour"},
+        {"id": "long-c", "name": "averageConsumption", "type": "averageConsumption", "currentValue": 18.1, "unitConsumptionElectric": "kWhPer100Km"},
+        {"id": "cur-e", "name": "currentConsumption", "type": "currentConsumption", "currentValue": 0, "unitConsumptionElectric": "kWhPer100Km"}],
+      "currentConsumptions": [{"id": "cc-e", "name": "electric", "consumptionType": "electric", "consumptionValue": "/TripComputer/valueIndications/cur-e"}],
+      "resets": [
+        {"id": "rs-short", "name": "resetShort", "period": "resetShort", "state": "calculated"},
+        {"id": "rs-long", "name": "resetLong", "period": "resetLong", "state": "calculated"},
+        {"id": "rs-all", "name": "resetAll", "period": "resetAll", "state": "calculated"}]
+    },
+    "Maintenance": {
+      "services": [
+        {"id": "svc-insp", "name": "inspection", "serviceType": "inspection",
+         "dueInDistance": "/Maintenance/valueIndications/insp-d", "dueInTime": "/Maintenance/valueIndications/insp-t"}],
+      "valueIndications": [
+        {"id": "insp-d", "name": "dueInDistance", "currentValue": 12400, "unitDistance": "km"},
+        {"id": "insp-t", "name": "dueInTime", "currentValue": 187, "unitTime": "day"}]
+    },
+    "vehicledynamics": {
+      "doorsStatus": [
+        {"id": "door-fl", "name": "frontLeft", "isOpen": false}, {"id": "door-fr", "name": "frontRight", "isOpen": false},
+        {"id": "door-bl", "name": "backLeft", "isOpen": false},  {"id": "door-br", "name": "backRight", "isOpen": false},
+        {"id": "trunk", "name": "trunkLid", "isOpen": false},    {"id": "bonnet", "name": "bonnet", "isOpen": false}],
+      "vehicleStates": [
+        {"id": "vs-ign", "name": "ignition", "switchValue": "ON"}, {"id": "vs-ready", "name": "drivingReady", "switchValue": "OFF"},
+        {"id": "vs-epb", "name": "parkBrake", "switchValue": "ON"}, {"id": "vs-key", "name": "keyContact", "switchValue": "ON"}],
+      "userPresence": [{"id": "up", "name": "userPresence", "userState": "DriverPresent"}]
+    }
+  }
+}

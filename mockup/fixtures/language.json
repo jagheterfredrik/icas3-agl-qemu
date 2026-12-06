@@ -1,0 +1,23 @@
+{
+  "service": "language",
+  "description": "System language strategy and per-component language negotiation",
+  "resources": {
+    "settings": [
+      {"id": "en-gb", "name": "en-gb", "language": "en-gb", "isSDS": true, "isVisible": true, "voiceType": "female"},
+      {"id": "de",    "name": "de",    "language": "de",    "isSDS": true, "isVisible": true, "voiceType": "female"},
+      {"id": "fr",    "name": "fr",    "language": "fr",    "isSDS": true, "isVisible": true, "voiceType": "male"},
+      {"id": "sv",    "name": "sv",    "language": "sv",    "isSDS": true, "isVisible": true, "voiceType": "female"},
+      {"id": "es",    "name": "es",    "language": "es",    "isSDS": true, "isVisible": true, "voiceType": "female"},
+      {"id": "en-us", "name": "en-us", "language": "en-us", "isSDS": true, "isVisible": true, "voiceType": "male"}
+    ],
+    "strategies": [
+      {"id": "strategy", "name": "system",
+       "main": "/language/settings/en-gb", "fallback": "/language/settings/en-gb", "default": "/language/settings/en-gb"}
+    ],
+    "components": [
+      {"id": "gui", "name": "onboardUserInterface", "type": "graphicalUserInterface",
+       "currentSetting": "/language/settings/en-gb", "state": "ready"}
+    ],
+    "requestedSettings": []
+  }
+}

@@ -1,0 +1,8 @@
+# Units masked in the QEMU rootfs. One per line; anything after the name is a comment.
+# They need hardware or QNX-host services that QEMU doesn't provide.
+qseecomd.service            TrustZone secure-app daemon
+mcu-interpreter.service     MCU link over SPI
+spi-service.service         SPI to MCU
+resize-userdata.service     not needed on fresh images
+radio.service               tuner over SPI; floods dmesg with tuner_spi_transfer errors
+viwics.service              serves hvac, lighting, window, ... with no data; rsi-mockup serves them (rsi-mockup.list)

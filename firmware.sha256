@@ -1,0 +1,26 @@
+# ICAS3 software release 1751, part number 3G8919360BL (AGL/HMI build of 2024-05-10).
+# SHA-256 of the files scripts/import-firmware.sh takes from it. None of them are
+# in this repository: you supply your own copy.
+#
+# The whole archive, for reference (import-firmware.sh checks the files, not this):
+5bc467df6b619a6bf889423b947a0a534001030aa92739a45668fb0a9e2c0ff5  3G8919360BL.zip
+#
+ac5f08d52f787981e648530621dd534942128548f78bc6fc6b76aa59766fd740  agl-sysfs-dm-verity.ext4
+c778123dcbbff57b0601190397996747033cf4f41773df49daa7b0c5d97eba6c  NON-HLOS.bin
+df84c89e1cfd8a1a550f1249a6ebd2bab19e54cad52a083cc9bd19f745bd975b  agl-lge_custom.ext4.sparse
+298e1f82653d9f709cc9e4b252d03094a978fe20c2680d39bdd4a952ba6ece43  agl-speech.ext4.sparse
+a0f363be1c3d0c619476f8f608499329952843609222807990ee7199ada9e00d  lvm-dm-verity.img.merkle.sparse
+4a4179f9e53316113cd45c9f576ac794dd5813177416c21773a1fba7266f0eac  agl-vw_hmi.ext4.sparse.se_eu
+9cc3cef84fd8d46dbd730b4cf507ee7630886f17a061d7650ac4ce1f322769ea  agl-vw_hmi.ext4.sparse.sk_eu
+a1f01ff63dc5c50316320afbce9033a3065df27985cfd05b0c8896e25f0470d0  agl-vw_hmi.ext4.sparse.sk_rdw
+634c13d1a9a1ec13d0d11acfab9256445d6d5d4703498c2a1e404d30a267c943  agl-vw_hmi.ext4.sparse.vw_eu
+c911f14e06204ba965c611815f1f0e26d1bcacd6a16574eeff664d8b0bbfabd1  agl-vw_hmi.ext4.sparse.vw_jp
+a4d51c07b4f5f34812ca8525394adf7ef43a02764eb862256a7ccb97b43b764a  agl-vw_hmi.ext4.sparse.vw_nar
+e1968c62d90929c933bf4f97f9974b7e8927d49fcd81a7b614aa06698b2e784a  agl-vw_hmi.ext4.sparse.vw_rdw
+0b171aad554ee33039191831eaea78a8b8d86214d8ce467c6702e034d7a1b323  agl-user_storage.ext4.sparse.se_eu
+cdbaa3ed542d9f6499a87f708e4ef3fb6fba5f02006c57eab039de07d539482d  agl-user_storage.ext4.sparse.sk_eu
+93afd15130312871f5c1733c84ef2e6b83ce6669796de41fa81e563f14931d1f  agl-user_storage.ext4.sparse.sk_rdw
+185265d00d109a7bd22a9427bf29d5fa50d495a669a241a5c9c369db4ae49484  agl-user_storage.ext4.sparse.vw_eu
+6e14c04025833c7359edb8c399234b2b8e6939a857a9232a5439613f01545f80  agl-user_storage.ext4.sparse.vw_jp
+688eef119234299a1ed7bcb64a7787aa310a730c4ac9beacd1a541e92ddcbcbb  agl-user_storage.ext4.sparse.vw_nar
+6e14c04025833c7359edb8c399234b2b8e6939a857a9232a5439613f01545f80  agl-user_storage.ext4.sparse.vw_rdw

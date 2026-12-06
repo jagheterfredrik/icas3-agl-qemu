@@ -1,0 +1,24 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - name: No firmware in the tree
+        run: |
+          bad=0
+          while IFS= read -r -d "" f; do
+            s=$(wc -c < "$f"); if (( s > 1048576 )); then echo "$f: over 1 MB"; bad=1; fi
+            m=$(head -c 4 "$f" | od -An -tx1 | tr -d " \n")
+            case "$m" in 7f454c46|3aff26ed|504b0304) echo "$f: binary ($m)"; bad=1 ;; esac
+          done < <(git ls-files -z)
+          exit $bad
+      - name: shellcheck
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq shellcheck
+          shellcheck -S warning setup.sh run.sh scripts/*.sh tools/*.sh modules/*.sh overlay/usr/lib/qemu/*.sh .githooks/pre-commit
+      - name: Python syntax
+        run: python3 -m py_compile tools/*.py
+      - name: Build the kernel module and GBM stub
+        run: CONTAINER=docker scripts/build-guest.sh

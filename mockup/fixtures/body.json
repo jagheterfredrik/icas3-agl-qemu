@@ -1,0 +1,37 @@
+{
+  "services": {
+    "window": {
+      "sunblinds": [{"id": "sb", "name": "sunblind", "roofBlindSlide": "/window/motionControls/mc-blind"}],
+      "motionControls": [{"id": "mc-blind", "name": "roofBlindSlide", "currentValue": 0, "targetValue": 0,
+        "motionState": "idleStop", "openingDirection": "frontToRear",
+        "openingRestrictionReason": null, "closingRestrictionReason": null}]
+    },
+    "safetybeltwarning": {
+      "seats": [
+        {"id": "sbw-1d", "name": "row1DriverSide", "rowNumber": 1, "type": "driverSide", "state": "isFastent"},
+        {"id": "sbw-1c", "name": "row1CoDriverSide", "rowNumber": 1, "type": "coDriverSide", "state": "isEmpty"},
+        {"id": "sbw-2d", "name": "row2DriverSide", "rowNumber": 2, "type": "driverSide", "state": "isEmpty"},
+        {"id": "sbw-2m", "name": "row2MiddleSide", "rowNumber": 2, "type": "middleSide", "state": "isEmpty"},
+        {"id": "sbw-2c", "name": "row2CoDriverSide", "rowNumber": 2, "type": "coDriverSide", "state": "isEmpty"}]
+    },
+    "seating": {
+      "seats": [
+        {"id": "st-1l", "name": "row1Left", "memberOfRow": "row1", "isSeatOnDriverSide": true, "location": "left",
+         "seatbeltBuckleState": "/seating/switchIndications/si-belt-1l"},
+        {"id": "st-1r", "name": "row1Right", "memberOfRow": "row1", "isSeatOnDriverSide": false, "location": "right",
+         "seatbeltBuckleState": "/seating/switchIndications/si-belt-1r"}],
+      "generalSettings": [{"id": "gs", "name": "generalSettings", "coDriverOccupation": "notOccupied"}],
+      "switchIndications": [
+        {"id": "si-belt-1l", "name": "seatbeltBuckleStateRow1Left", "switchValue": "locked", "switchValueConfiguration": ["locked", "unlocked"]},
+        {"id": "si-belt-1r", "name": "seatbeltBuckleStateRow1Right", "switchValue": "unlocked", "switchValueConfiguration": ["locked", "unlocked"]}]
+    },
+    "emulator": {
+      "controls": [
+        {"id": "c-body-dbelt", "name": "driverBelt", "group": "Body", "label": "Driver belt buckled", "kind": "toggle", "field": "driverBelt", "order": 70},
+        {"id": "c-body-cseat", "name": "coDriverSeated", "group": "Body", "label": "Passenger seated", "kind": "toggle", "field": "coDriverSeated", "order": 71},
+        {"id": "c-body-cbelt", "name": "coDriverBelt", "group": "Body", "label": "Passenger belt buckled", "kind": "toggle", "field": "coDriverBelt", "order": 72},
+        {"id": "c-body-blind", "name": "sunblind", "group": "Body", "label": "Sunroof blind", "kind": "button", "action": "sunblindToggle", "buttonLabel": "Open/close", "order": 73}
+      ]
+    }
+  }
+}

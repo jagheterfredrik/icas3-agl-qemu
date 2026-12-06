@@ -1,0 +1,30 @@
+# Firmware and everything derived from it. Never commit these.
+/firmware/
+/images/
+/build/
+*.img
+*.ext4
+*.sparse
+*.sparse.*
+*.zip
+*.7z
+*.tar.gz
+*.jar
+*.so
+*.so.*
+*.ko
+*.dtb
+*.log
+*.kallsyms
+
+# Module build leftovers
+modules/**/*.o
+modules/**/*.mod.c
+modules/**/.*.cmd
+modules/**/Module.symvers
+modules/**/modules.order
+modules/**/.tmp_versions/
+
+.DS_Store
+.claude/
+__pycache__/

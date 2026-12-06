@@ -1,0 +1,9 @@
+{
+  "service": "IntentBroker",
+  "description": "Generic intents between HMI and apps; the HMI receives wap.openMainDisplayFullscreen",
+  "resources": {
+    "receivers": [{"id": "rcv-open", "name": "wap.openMainDisplayFullscreen"}],
+    "arguments": [],
+    "intents": []
+  }
+}

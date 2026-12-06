@@ -1,0 +1,13 @@
+{
+  "services": {
+    "notificationmanager": {
+      "popups": [],
+      "notifications": [],
+      "additionalParameters": []
+    },
+    "notificationsupport": {
+      "notifications": [],
+      "additionalparameters": []
+    }
+  }
+}

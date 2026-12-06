@@ -1,0 +1,545 @@
+{
+ "services": {
+  "AudioInformation": {
+   "entertainmentSources": [],
+   "selectionListItems": []
+  },
+  "audiomanagement": {
+   "globals": [
+    {
+     "id": "111ee2c9-d0b3-5d9d-8768-e1a12706b3fa",
+     "name": "globals",
+     "foregroundConnection": "/audiomanagement/connections/ent-main",
+     "entertainmentConnection": "/audiomanagement/connections/ent-main",
+     "settingFocus": "/audiomanagement/connections/ent-main",
+     "usesFactorySettings": false
+    }
+   ],
+   "connections": [
+    {
+     "id": "ann-nav",
+     "name": "ANN_AMP_NAV_TONE",
+     "status": "stopped"
+    },
+    {
+     "id": "ann-ring",
+     "name": "ANN_AMP_PHONE_RINGER_OUTBAND",
+     "status": "stopped"
+    },
+    {
+     "id": "fct-mute",
+     "name": "FCT_AMP_USER_MUTE",
+     "status": "stopped"
+    }
+   ],
+   "volumesettings": [
+    {
+     "id": "vol-ent",
+     "name": "VolumeEntertainment",
+     "value": 14,
+     "valueMin": 0,
+     "valueMax": 40
+    },
+    {
+     "id": "vol-ent-limit",
+     "name": "VolumeEntertainmentLimit",
+     "value": 30,
+     "valueMin": 0,
+     "valueMax": 40
+    },
+    {
+     "id": "vol-nav",
+     "name": "VolumeNavigation",
+     "value": 18,
+     "valueMin": 0,
+     "valueMax": 40
+    },
+    {
+     "id": "vol-phone",
+     "name": "VolumePhone",
+     "value": 20,
+     "valueMin": 0,
+     "valueMax": 40
+    },
+    {
+     "id": "vol-ring",
+     "name": "VolumeRingtone",
+     "value": 16,
+     "valueMin": 0,
+     "valueMax": 40
+    },
+    {
+     "id": "vol-ta",
+     "name": "VolumeTA",
+     "value": 22,
+     "valueMin": 0,
+     "valueMax": 40
+    },
+    {
+     "id": "vol-sds",
+     "name": "VolumeSDS",
+     "value": 18,
+     "valueMin": 0,
+     "valueMax": 40
+    }
+   ],
+   "sinks": [
+    {
+     "id": "sink-ent",
+     "name": "entertainment",
+     "audioStatus": "audible",
+     "amplifierId": "internal",
+     "availableSoundFunctions": [
+      "balance",
+      "fader",
+      "eq"
+     ],
+     "eqFrequencies": [
+      60,
+      250,
+      1000,
+      4000,
+      12000
+     ]
+    },
+    {
+     "id": "sink-ann",
+     "name": "announcement",
+     "audioStatus": "audible",
+     "amplifierId": "internal",
+     "availableSoundFunctions": [],
+     "eqFrequencies": []
+    }
+   ],
+   "controls": []
+  },
+  "radio": {
+   "players": [
+    {
+     "id": "mainplayer",
+     "name": "MainPlayer",
+     "state": "play",
+     "freq": 101700,
+     "band": "/radio/bands/fm",
+     "currentItem": "/radio/audiosegments/seg-ffn",
+     "collection": "/radio/collections/main",
+     "scanActive": false,
+     "isLiveContent": true,
+     "trafficProgramStatus": "TP",
+     "tuneScan": "idle",
+     "autoStore": false
+    }
+   ],
+   "bands": [
+    {
+     "id": "am",
+     "name": "am",
+     "radioDataSystem": false,
+     "trafficProgramme": false,
+     "alternativeFrequency": false,
+     "ranges": [
+      "/radio/ranges/am"
+     ]
+    },
+    {
+     "id": "fm",
+     "name": "fm",
+     "radioDataSystem": true,
+     "trafficProgramme": true,
+     "alternativeFrequency": true,
+     "ranges": [
+      "/radio/ranges/fm"
+     ]
+    },
+    {
+     "id": "dab",
+     "name": "dab",
+     "radioDataSystem": false,
+     "trafficProgramme": true,
+     "alternativeFrequency": false,
+     "ranges": [
+      "/radio/ranges/dab"
+     ]
+    }
+   ],
+   "ranges": [
+    {
+     "id": "am",
+     "name": "am",
+     "rangeMin": 531,
+     "rangeMax": 1602,
+     "rangeStep": 9
+    },
+    {
+     "id": "fm",
+     "name": "fm",
+     "rangeMin": 87500,
+     "rangeMax": 108000,
+     "rangeStep": 100
+    },
+    {
+     "id": "dab",
+     "name": "dab",
+     "rangeMin": 174928,
+     "rangeMax": 239200,
+     "rangeStep": 1
+    }
+   ],
+   "stations": [
+    {
+     "id": "st-ndr2",
+     "name": "NDR 2",
+     "nameLong": "NDR 2",
+     "nameShort": "NDR 2",
+     "nameMedium": "NDR 2",
+     "frequency": 87600,
+     "freqLabel": "87.6 MHz",
+     "pi": 54210,
+     "isTrafficProgramme": true,
+     "audioStatus": "analogue",
+     "radiotext": "NDR 2 - Der beste Mix",
+     "logoOverDark": "",
+     "bands": [
+      "/radio/bands/fm"
+     ],
+     "audioSegment": "/radio/audiosegments/seg-ndr2"
+    },
+    {
+     "id": "st-ffn",
+     "name": "radio ffn",
+     "nameLong": "radio ffn",
+     "nameShort": "ffn",
+     "nameMedium": "radio ffn",
+     "frequency": 101700,
+     "freqLabel": "101.7 MHz",
+     "pi": 54177,
+     "isTrafficProgramme": true,
+     "audioStatus": "analogue",
+     "radiotext": "ffn - Niedersachsens Hitradio",
+     "logoOverDark": "",
+     "bands": [
+      "/radio/bands/fm"
+     ],
+     "audioSegment": "/radio/audiosegments/seg-ffn"
+    },
+    {
+     "id": "st-dlf",
+     "name": "Deutschlandfunk",
+     "nameLong": "Deutschlandfunk",
+     "nameShort": "DLF",
+     "nameMedium": "Deutschlandfunk",
+     "frequency": 0,
+     "freqLabel": "Block 5C",
+     "pi": 53792,
+     "isTrafficProgramme": false,
+     "audioStatus": "digital",
+     "radiotext": "Nachrichten",
+     "logoOverDark": "",
+     "bands": [
+      "/radio/bands/dab"
+     ],
+     "audioSegment": "/radio/audiosegments/seg-dlf"
+    },
+    {
+     "id": "st-n-joy",
+     "name": "N-JOY",
+     "nameLong": "N-JOY",
+     "nameShort": "N-JOY",
+     "nameMedium": "N-JOY",
+     "frequency": 94200,
+     "freqLabel": "94.2 MHz",
+     "pi": 54213,
+     "isTrafficProgramme": true,
+     "audioStatus": "analogue",
+     "radiotext": "N-JOY - Pop & Hits",
+     "logoOverDark": "",
+     "bands": [
+      "/radio/bands/fm"
+     ],
+     "audioSegment": "/radio/audiosegments/seg-n-joy"
+    }
+   ],
+   "audiosegments": [
+    {
+     "id": "seg-ndr2",
+     "name": "Daylight",
+     "songTitle": "Daylight",
+     "songArtist": "David Kushner",
+     "songAlbum": "",
+     "songImage": "",
+     "showName": "",
+     "station": "/radio/stations/st-ndr2"
+    },
+    {
+     "id": "seg-ffn",
+     "name": "Flowers",
+     "songTitle": "Flowers",
+     "songArtist": "Miley Cyrus",
+     "songAlbum": "",
+     "songImage": "",
+     "showName": "",
+     "station": "/radio/stations/st-ffn"
+    },
+    {
+     "id": "seg-dlf",
+     "name": "Informationen am Morgen",
+     "songTitle": "Informationen am Morgen",
+     "songArtist": "",
+     "songAlbum": "",
+     "songImage": "",
+     "showName": "",
+     "station": "/radio/stations/st-dlf"
+    },
+    {
+     "id": "seg-n-joy",
+     "name": "Houdini",
+     "songTitle": "Houdini",
+     "songArtist": "Dua Lipa",
+     "songAlbum": "",
+     "songImage": "",
+     "showName": "",
+     "station": "/radio/stations/st-n-joy"
+    }
+   ],
+   "presets": [
+    {
+     "id": "pr-1",
+     "name": "preset1",
+     "position": 1,
+     "station": "/radio/stations/st-ndr2"
+    },
+    {
+     "id": "pr-2",
+     "name": "preset2",
+     "position": 2,
+     "station": "/radio/stations/st-ffn"
+    },
+    {
+     "id": "pr-3",
+     "name": "preset3",
+     "position": 3,
+     "station": "/radio/stations/st-dlf"
+    },
+    {
+     "id": "pr-4",
+     "name": "preset4",
+     "position": 4,
+     "station": "/radio/stations/st-n-joy"
+    }
+   ],
+   "stationLists": [
+    {
+     "id": "main",
+     "name": "MainStationList",
+     "listItems": [
+      "/radio/stations/st-ndr2",
+      "/radio/stations/st-ffn",
+      "/radio/stations/st-dlf",
+      "/radio/stations/st-n-joy"
+     ],
+     "size": 4,
+     "stationListSorting": "alphabet"
+    }
+   ],
+   "collections": [
+    {
+     "id": "main",
+     "name": "MainCollection",
+     "playableItems": [
+      "/radio/audiosegments/seg-ndr2",
+      "/radio/audiosegments/seg-ffn",
+      "/radio/audiosegments/seg-dlf",
+      "/radio/audiosegments/seg-n-joy"
+     ]
+    }
+   ]
+  },
+  "sourcemanager": {
+   "entertainmentSources": [
+    {
+     "id": "es-main",
+     "name": "mainunit",
+     "sourcetype": "radio",
+     "sinktype": "mainunit",
+     "content": "/radio/players/mainplayer"
+    }
+   ],
+   "playbackDevices": []
+  },
+  "waveplayer": {
+   "waveplayers": [
+    {
+     "id": "wp-hmi",
+     "name": "waveplayerHMI",
+     "repeat": false
+    },
+    {
+     "id": "wp-phone",
+     "name": "waveplayerPhone",
+     "repeat": true
+    },
+    {
+     "id": "wp-nav",
+     "name": "waveplayerNavigation",
+     "repeat": false
+    }
+   ],
+   "wavefiles": [
+    {
+     "id": "wf-acknowledge",
+     "name": "acknowledge",
+     "type": "acknowledge",
+     "isDefault": true
+    },
+    {
+     "id": "wf-error",
+     "name": "error",
+     "type": "error",
+     "isDefault": true
+    },
+    {
+     "id": "wf-touch",
+     "name": "touch",
+     "type": "touch",
+     "isDefault": true
+    },
+    {
+     "id": "wf-sensorkey",
+     "name": "sensorkey",
+     "type": "sensorkey",
+     "isDefault": true
+    },
+    {
+     "id": "wf-gesture",
+     "name": "gesture",
+     "type": "gesture",
+     "isDefault": true
+    },
+    {
+     "id": "wf-gesture-negative",
+     "name": "gesture-negative",
+     "type": "gesture-negative",
+     "isDefault": true
+    },
+    {
+     "id": "wf-ringtone",
+     "name": "ringtone",
+     "type": "ringtone",
+     "isDefault": true
+    },
+    {
+     "id": "wf-navpoi",
+     "name": "navpoi",
+     "type": "navpoi",
+     "isDefault": true
+    },
+    {
+     "id": "wf-goodbye",
+     "name": "goodbye",
+     "type": "goodbye",
+     "isDefault": true
+    }
+   ],
+   "acousticFeedbacks": [],
+   "settings": [
+    {
+     "id": "wp-set",
+     "name": "acousticFeedbacksTouch",
+     "usesSetting": true
+    }
+   ]
+  },
+  "emulator": {
+   "controls": [
+    {
+     "id": "c-media-play",
+     "name": "mediaPlayPause",
+     "group": "Media",
+     "label": "Play / pause",
+     "kind": "button",
+     "action": "media.playpause",
+     "order": 50
+    },
+    {
+     "id": "c-media-prev",
+     "name": "mediaPrev",
+     "group": "Media",
+     "label": "Previous",
+     "kind": "button",
+     "action": "media.prev",
+     "order": 51
+    },
+    {
+     "id": "c-media-next",
+     "name": "mediaNext",
+     "group": "Media",
+     "label": "Next",
+     "kind": "button",
+     "action": "media.next",
+     "order": 52
+    },
+    {
+     "id": "c-media-like",
+     "name": "mediaLike",
+     "group": "Media",
+     "label": "Like",
+     "kind": "button",
+     "action": "media.like",
+     "order": 53
+    },
+    {
+     "id": "c-media-shuffle",
+     "name": "mediaShuffle",
+     "group": "Media",
+     "label": "Shuffle",
+     "kind": "button",
+     "action": "media.shuffle",
+     "order": 54
+    },
+    {
+     "id": "c-media-repeat",
+     "name": "mediaRepeat",
+     "group": "Media",
+     "label": "Repeat mode",
+     "kind": "button",
+     "action": "media.repeat",
+     "order": 55
+    },
+    {
+     "id": "c-media-volume",
+     "name": "volume",
+     "group": "Media",
+     "label": "Volume",
+     "kind": "slider",
+     "field": "volume",
+     "min": 0,
+     "max": 40,
+     "step": 1,
+     "order": 56
+    },
+    {
+     "id": "c-media-policy",
+     "name": "audioSourcePolicy",
+     "group": "Media",
+     "label": "Audio-source requests",
+     "kind": "select",
+     "field": "audioSourcePolicy",
+     "options": [
+      "grant",
+      "reject"
+     ],
+     "order": 57
+    },
+    {
+     "id": "c-media-radio",
+     "name": "mediaRadio",
+     "group": "Media",
+     "label": "Back to radio",
+     "kind": "button",
+     "action": "media.radio",
+     "order": 58
+    }
+   ]
+  }
+ }
+}

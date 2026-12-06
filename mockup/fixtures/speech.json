@@ -1,0 +1,24 @@
+{
+  "services": {
+    "tts": {
+      "players": [{"id": "shift", "name": "SHIFT_TTS_PLAYER", "playerState": "idle", "requestedState": "idle", "queue": []}],
+      "prompts": [],
+      "services": [{"id": "tts-main", "name": "onboardTextToSpeech", "language": "en-gb", "voiceGender": "female"}]
+    },
+    "audiomanagement": {
+      "connections": [
+        {"id": "ann-tts", "name": "ANN_AMP_TTS_READOUT_CONT", "status": "stopped"},
+        {"id": "ann-tone", "name": "ANN_AMP_TONE_SYSTEM", "status": "stopped"},
+        {"id": "ent-main", "name": "ENT_AMP_MAIN", "status": "started"}
+      ]
+    },
+    "speechactivationcontroller": {
+      "globals": [{"id": "g", "name": "globalObject", "speechState": "notActive", "pttInput": "none"}],
+      "speechAssistants": [{"id": "sa-native", "name": "onboardSpeechDialogSystem", "type": "native", "isClientReady": true,
+        "speechAssistantState": "/speechactivationcontroller/speechAssistantStates/sa-native"}],
+      "speechAssistantStates": [{"id": "sa-native", "name": "onboardSpeechDialogSystem", "activationState": "notActive", "audioZone": "all"}],
+      "speechEvents": [],
+      "wupRecognizers": []
+    }
+  }
+}

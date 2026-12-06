@@ -1,0 +1,6 @@
+# Initcalls stubbed out of the 1751 kernel (linux.img, 4.4.162 built 2024-05-10).
+# Format: <address> <expected first insn> <return value>  # symbol / reason
+# Add entries with: tools/patch-kernel.py --entry firmware/vm-boot/linux.img <kallsyms> <symbol>
+# (<kallsyms>: the kernel's symbol table, e.g. /proc/kallsyms from a booted guest as root)
+ffffff8008e2e69c a9b97bfd  -19  # shmem_init (LGE shmem-vmipc over QVM vdev-shmem; mm's shmem_init is the other one)
+ffffff8008436a8c a9ba7bfd    0  # push_msg_from_cpu (MICOM IPC to the MCU; NULL spi device -> oops in every client)

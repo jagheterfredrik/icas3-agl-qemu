@@ -1,0 +1,234 @@
+{
+ "services": {
+  "inputcontrol": {
+   "inputDevices": [
+    {
+     "id": "mflUpKey",
+     "name": "mflUpKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflDownKey",
+     "name": "mflDownKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflLeftKey",
+     "name": "mflLeftKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflRightKey",
+     "name": "mflRightKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflOkKey",
+     "name": "mflOkKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflVolumeUpKey",
+     "name": "mflVolumeUpKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflVolumeDownKey",
+     "name": "mflVolumeDownKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflPttKey",
+     "name": "mflPttKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflMenuUpKey",
+     "name": "mflMenuUpKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflMenuDownKey",
+     "name": "mflMenuDownKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    },
+    {
+     "id": "mflFasKey",
+     "name": "mflFasKey",
+     "inputCapabilities": {
+      "type": "key"
+     },
+     "currentState": null,
+     "preAssignedTargets": [],
+     "unassignedActions": []
+    }
+   ],
+   "inputUnits": [
+    {
+     "id": "mflLeft",
+     "name": "mflLeft",
+     "controlClient": "HMI",
+     "inputs": [
+      "/inputcontrol/inputDevices/mflVolumeUpKey",
+      "/inputcontrol/inputDevices/mflVolumeDownKey",
+      "/inputcontrol/inputDevices/mflPttKey",
+      "/inputcontrol/inputDevices/mflMenuUpKey",
+      "/inputcontrol/inputDevices/mflMenuDownKey",
+      "/inputcontrol/inputDevices/mflFasKey"
+     ]
+    },
+    {
+     "id": "mflRight",
+     "name": "mflRight",
+     "controlClient": "HMI",
+     "inputs": [
+      "/inputcontrol/inputDevices/mflUpKey",
+      "/inputcontrol/inputDevices/mflDownKey",
+      "/inputcontrol/inputDevices/mflLeftKey",
+      "/inputcontrol/inputDevices/mflRightKey",
+      "/inputcontrol/inputDevices/mflOkKey"
+     ]
+    }
+   ]
+  },
+  "input": {
+   "inputTargets": [],
+   "keyStates": []
+  },
+  "emulator": {
+   "controls": [
+    {
+     "id": "c-mfl-0",
+     "name": "mfl-0",
+     "group": "Steering wheel",
+     "label": "Up",
+     "kind": "button",
+     "action": "mfl:mflUpKey",
+     "order": 70
+    },
+    {
+     "id": "c-mfl-1",
+     "name": "mfl-1",
+     "group": "Steering wheel",
+     "label": "Down",
+     "kind": "button",
+     "action": "mfl:mflDownKey",
+     "order": 71
+    },
+    {
+     "id": "c-mfl-2",
+     "name": "mfl-2",
+     "group": "Steering wheel",
+     "label": "Left",
+     "kind": "button",
+     "action": "mfl:mflLeftKey",
+     "order": 72
+    },
+    {
+     "id": "c-mfl-3",
+     "name": "mfl-3",
+     "group": "Steering wheel",
+     "label": "Right",
+     "kind": "button",
+     "action": "mfl:mflRightKey",
+     "order": 73
+    },
+    {
+     "id": "c-mfl-4",
+     "name": "mfl-4",
+     "group": "Steering wheel",
+     "label": "OK",
+     "kind": "button",
+     "action": "mfl:mflOkKey",
+     "order": 74
+    },
+    {
+     "id": "c-mfl-5",
+     "name": "mfl-5",
+     "group": "Steering wheel",
+     "label": "OK (hold)",
+     "kind": "button",
+     "action": "mfl:mflOkKey:long",
+     "order": 75
+    },
+    {
+     "id": "c-mfl-6",
+     "name": "mfl-6",
+     "group": "Steering wheel",
+     "label": "Voice (PTT)",
+     "kind": "button",
+     "action": "mfl:mflPttKey",
+     "order": 76
+    },
+    {
+     "id": "c-mfl-7",
+     "name": "mfl-7",
+     "group": "Steering wheel",
+     "label": "Vol +",
+     "kind": "button",
+     "action": "mfl:mflVolumeUpKey",
+     "order": 77
+    },
+    {
+     "id": "c-mfl-8",
+     "name": "mfl-8",
+     "group": "Steering wheel",
+     "label": "Vol −",
+     "kind": "button",
+     "action": "mfl:mflVolumeDownKey",
+     "order": 78
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,755 @@
+{
+ "services": {
+  "AmbientLight": {
+   "generalSettings": [
+    {
+     "id": "gs",
+     "name": "generalSettings",
+     "functionalAmbientLightingState": "/AmbientLight/switchControls/sc-func"
+    }
+   ],
+   "functionalAmbientMembers": [
+    {
+     "id": "fam-telephone",
+     "name": "telephone",
+     "hierarchyLevel": 1,
+     "activationState": "/AmbientLight/switchControls/sc-fam-telephone"
+    },
+    {
+     "id": "fam-climate",
+     "name": "climate",
+     "hierarchyLevel": 1,
+     "activationState": "/AmbientLight/switchControls/sc-fam-climate"
+    },
+    {
+     "id": "fam-warningOpenDoor",
+     "name": "warningOpenDoor",
+     "hierarchyLevel": 1,
+     "activationState": "/AmbientLight/switchControls/sc-fam-warningOpenDoor"
+    },
+    {
+     "id": "fam-welcomeCeremony",
+     "name": "welcomeCeremony",
+     "hierarchyLevel": 1,
+     "activationState": "/AmbientLight/switchControls/sc-fam-welcomeCeremony"
+    },
+    {
+     "id": "fam-pdc",
+     "name": "pdc",
+     "hierarchyLevel": 1,
+     "activationState": "/AmbientLight/switchControls/sc-fam-pdc"
+    },
+    {
+     "id": "fam-laneAssist",
+     "name": "laneAssist",
+     "hierarchyLevel": 1,
+     "activationState": "/AmbientLight/switchControls/sc-fam-laneAssist"
+    }
+   ],
+   "illuminationProfiles": [
+    {
+     "id": "ip-1",
+     "name": "AMB_Custom_Profile1",
+     "illuminationProfileType": "custom",
+     "ambientColor": "/AmbientLight/colorValues/cv-a06",
+     "contourColor": "/AmbientLight/colorValues/cv-c02",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-1",
+     "illuminationZones": [
+      {
+       "location": "footwellFrontRear",
+       "brightness": {
+        "id": "vc-z1-footwellFrontRear",
+        "name": "brightness_footwellFrontRear",
+        "uri": "/AmbientLight/valueControls/vc-z1-footwellFrontRear"
+       },
+       "illuminationMember": [
+        "frontFootwellLighting",
+        "rearFootwellLighting"
+       ]
+      },
+      {
+       "location": "doorsFrontRear",
+       "brightness": {
+        "id": "vc-z1-doorsFrontRear",
+        "name": "brightness_doorsFrontRear",
+        "uri": "/AmbientLight/valueControls/vc-z1-doorsFrontRear"
+       },
+       "illuminationMember": [
+        "frontDoorsStripLighting",
+        "rearDoorsStripLighting"
+       ]
+      },
+      {
+       "location": "cockpit",
+       "brightness": {
+        "id": "vc-z1-cockpit",
+        "name": "brightness_cockpit",
+        "uri": "/AmbientLight/valueControls/vc-z1-cockpit"
+       },
+       "illuminationMember": [
+        "cockpitStripLighting"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ip-2",
+     "name": "AMB_Automatic_Profile2",
+     "illuminationProfileType": "automatic",
+     "ambientColor": "/AmbientLight/colorValues/cv-a11",
+     "contourColor": "/AmbientLight/colorValues/cv-c01",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-2",
+     "illuminationZones": []
+    },
+    {
+     "id": "ip-3",
+     "name": "AMB_Infinity_Profile3",
+     "illuminationProfileType": "predefined",
+     "ambientColor": "/AmbientLight/colorValues/cv-a05",
+     "contourColor": "/AmbientLight/colorValues/cv-c02",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-3",
+     "illuminationZones": []
+    },
+    {
+     "id": "ip-4",
+     "name": "AMB_Eternity_Profile4",
+     "illuminationProfileType": "predefined",
+     "ambientColor": "/AmbientLight/colorValues/cv-a04",
+     "contourColor": "/AmbientLight/colorValues/cv-c01",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-4",
+     "illuminationZones": []
+    },
+    {
+     "id": "ip-5",
+     "name": "AMB_Desire_Profile5",
+     "illuminationProfileType": "predefined",
+     "ambientColor": "/AmbientLight/colorValues/cv-a02",
+     "contourColor": "/AmbientLight/colorValues/cv-c04",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-5",
+     "illuminationZones": []
+    },
+    {
+     "id": "ip-6",
+     "name": "AMB_Euphoria_Profile6",
+     "illuminationProfileType": "predefined",
+     "ambientColor": "/AmbientLight/colorValues/cv-a03",
+     "contourColor": "/AmbientLight/colorValues/cv-c03",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-6",
+     "illuminationZones": []
+    },
+    {
+     "id": "ip-7",
+     "name": "AMB_Vitality_Profile7",
+     "illuminationProfileType": "predefined",
+     "ambientColor": "/AmbientLight/colorValues/cv-a08",
+     "contourColor": "/AmbientLight/colorValues/cv-c05",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-7",
+     "illuminationZones": []
+    },
+    {
+     "id": "ip-8",
+     "name": "AMB_Off_Profile8",
+     "illuminationProfileType": "off",
+     "ambientColor": "/AmbientLight/colorValues/cv-a11",
+     "contourColor": "/AmbientLight/colorValues/cv-c01",
+     "fixedColor": "/AmbientLight/colorValues/cv-fixed",
+     "assignedScheme": "/AmbientLight/schemes/sch-1",
+     "globalBrightness": "/AmbientLight/valueControls/vc-gb-8",
+     "illuminationZones": []
+    }
+   ],
+   "activeIlluminations": [
+    {
+     "id": "ai",
+     "name": "activeIllumination",
+     "activeIlluminationProfile": "/AmbientLight/illuminationProfiles/ip-1",
+     "trimColor": "/AmbientLight/colorValues/cv-trim",
+     "restrictionReason": null
+    }
+   ],
+   "schemes": [
+    {
+     "id": "sch-1",
+     "name": "scheme1",
+     "restrictionReason": null,
+     "colorScheme": [
+      {
+       "schemeLayerLocation": "roofFrontRear",
+       "schemeLayerSetup": "setupSchemeMemberTop"
+      },
+      {
+       "schemeLayerLocation": "doorsFrontRear",
+       "schemeLayerSetup": "setupSchemeMemberMiddle"
+      },
+      {
+       "schemeLayerLocation": "footwellFrontRear",
+       "schemeLayerSetup": "setupSchemeMemberBottom"
+      }
+     ]
+    },
+    {
+     "id": "sch-2",
+     "name": "scheme2",
+     "restrictionReason": null,
+     "colorScheme": [
+      {
+       "schemeLayerLocation": "cockpit",
+       "schemeLayerSetup": "setupSchemeMemberUpperMiddle"
+      },
+      {
+       "schemeLayerLocation": "doorsFrontRear",
+       "schemeLayerSetup": "setupSchemeMemberLowerMiddle"
+      }
+     ]
+    }
+   ],
+   "colorValues": [
+    {
+     "id": "cv-a01",
+     "name": "ambientColor1",
+     "colorType": "ambientColor",
+     "red": 255,
+     "green": 120,
+     "blue": 0,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a02",
+     "name": "ambientColor2",
+     "colorType": "ambientColor",
+     "red": 255,
+     "green": 40,
+     "blue": 40,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a03",
+     "name": "ambientColor3",
+     "colorType": "ambientColor",
+     "red": 255,
+     "green": 0,
+     "blue": 140,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a04",
+     "name": "ambientColor4",
+     "colorType": "ambientColor",
+     "red": 170,
+     "green": 60,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a05",
+     "name": "ambientColor5",
+     "colorType": "ambientColor",
+     "red": 60,
+     "green": 80,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a06",
+     "name": "ambientColor6",
+     "colorType": "ambientColor",
+     "red": 67,
+     "green": 200,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a07",
+     "name": "ambientColor7",
+     "colorType": "ambientColor",
+     "red": 0,
+     "green": 230,
+     "blue": 200,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a08",
+     "name": "ambientColor8",
+     "colorType": "ambientColor",
+     "red": 60,
+     "green": 255,
+     "blue": 90,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a09",
+     "name": "ambientColor9",
+     "colorType": "ambientColor",
+     "red": 190,
+     "green": 255,
+     "blue": 0,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a10",
+     "name": "ambientColor10",
+     "colorType": "ambientColor",
+     "red": 255,
+     "green": 220,
+     "blue": 0,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a11",
+     "name": "ambientColor11",
+     "colorType": "ambientColor",
+     "red": 255,
+     "green": 255,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-a12",
+     "name": "ambientColor12",
+     "colorType": "ambientColor",
+     "red": 255,
+     "green": 180,
+     "blue": 120,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-c01",
+     "name": "contourColor1",
+     "colorType": "contourColor",
+     "red": 255,
+     "green": 255,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-c02",
+     "name": "contourColor2",
+     "colorType": "contourColor",
+     "red": 0,
+     "green": 160,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-c03",
+     "name": "contourColor3",
+     "colorType": "contourColor",
+     "red": 255,
+     "green": 120,
+     "blue": 0,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-c04",
+     "name": "contourColor4",
+     "colorType": "contourColor",
+     "red": 255,
+     "green": 0,
+     "blue": 60,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-c05",
+     "name": "contourColor5",
+     "colorType": "contourColor",
+     "red": 0,
+     "green": 255,
+     "blue": 140,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-trim",
+     "name": "trimColor",
+     "colorType": "trimColor",
+     "red": 255,
+     "green": 255,
+     "blue": 255,
+     "restrictionReason": null
+    },
+    {
+     "id": "cv-fixed",
+     "name": "fixedColor",
+     "colorType": "fixedColor",
+     "red": 255,
+     "green": 200,
+     "blue": 150,
+     "restrictionReason": null
+    }
+   ],
+   "switchControls": [
+    {
+     "id": "sc-fam-telephone",
+     "name": "telephoneActivationState",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fam-climate",
+     "name": "climateActivationState",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fam-warningOpenDoor",
+     "name": "warningOpenDoorActivationState",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fam-welcomeCeremony",
+     "name": "welcomeCeremonyActivationState",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fam-pdc",
+     "name": "pdcActivationState",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fam-laneAssist",
+     "name": "laneAssistActivationState",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-func",
+     "name": "functionalAmbientLightingState",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    }
+   ],
+   "valueControls": [
+    {
+     "id": "vc-gb-1",
+     "name": "globalBrightness1",
+     "currentValue": 70,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-z1-footwellFrontRear",
+     "name": "brightness_footwellFrontRear",
+     "currentValue": 60,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-z1-doorsFrontRear",
+     "name": "brightness_doorsFrontRear",
+     "currentValue": 70,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-z1-cockpit",
+     "name": "brightness_cockpit",
+     "currentValue": 70,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-2",
+     "name": "globalBrightness2",
+     "currentValue": 60,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-3",
+     "name": "globalBrightness3",
+     "currentValue": 70,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-4",
+     "name": "globalBrightness4",
+     "currentValue": 70,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-5",
+     "name": "globalBrightness5",
+     "currentValue": 80,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-6",
+     "name": "globalBrightness6",
+     "currentValue": 80,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-7",
+     "name": "globalBrightness7",
+     "currentValue": 80,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-gb-8",
+     "name": "globalBrightness8",
+     "currentValue": 0,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 10,
+     "restrictionReason": null
+    }
+   ]
+  },
+  "AtmospheresControl": {
+   "generals": [
+    {
+     "id": "gen",
+     "name": "general",
+     "activeProfile": "/AtmospheresControl/profiles/atm-ind",
+     "defaultValues": null,
+     "factoryReset": "notOrigin"
+    }
+   ],
+   "profiles": [
+    {
+     "id": "atm-off",
+     "name": "off",
+     "orderPosition": 0,
+     "ambColor": null,
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKPUR",
+     "audVolumeOffset": "noChange",
+     "fpkView": "noChange",
+     "homeScreen": null,
+     "playlistId": null
+    },
+    {
+     "id": "atm-ind",
+     "name": "ind",
+     "orderPosition": 1,
+     "ambColor": "#43C8FF",
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKPUR",
+     "audVolumeOffset": "noChange",
+     "fpkView": "noChange",
+     "homeScreen": null,
+     "playlistId": null
+    },
+    {
+     "id": "atm-chi",
+     "name": "chi",
+     "orderPosition": 2,
+     "ambColor": "#3C50FF",
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKCLT",
+     "audVolumeOffset": "down",
+     "fpkView": "Reduced",
+     "homeScreen": null,
+     "playlistId": null
+    },
+    {
+     "id": "atm-dyn",
+     "name": "dyn",
+     "orderPosition": 3,
+     "ambColor": "#FF2828",
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKEGY",
+     "audVolumeOffset": "up",
+     "fpkView": "SportView",
+     "homeScreen": null,
+     "playlistId": null
+    },
+    {
+     "id": "atm-joy",
+     "name": "joy",
+     "orderPosition": 4,
+     "ambColor": "#FF7800",
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKLIV",
+     "audVolumeOffset": "noChange",
+     "fpkView": "noChange",
+     "homeScreen": null,
+     "playlistId": null
+    },
+    {
+     "id": "atm-min",
+     "name": "min",
+     "orderPosition": 5,
+     "ambColor": "#FFFFFF",
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKPUR",
+     "audVolumeOffset": "down",
+     "fpkView": "Reduced",
+     "homeScreen": null,
+     "playlistId": null
+    },
+    {
+     "id": "atm-adv",
+     "name": "adv",
+     "orderPosition": 6,
+     "ambColor": "#3CFF5A",
+     "ambIlluminationProfile": "AMB_Custom_Profile1",
+     "audEqPreset": "VWHAKLIV",
+     "audVolumeOffset": "noChange",
+     "fpkView": "Offroad",
+     "homeScreen": null,
+     "playlistId": null
+    }
+   ],
+   "participants": [
+    {
+     "id": "par-amb",
+     "name": "amb",
+     "initState": "ready",
+     "state": "coupled"
+    },
+    {
+     "id": "par-pla",
+     "name": "pla",
+     "initState": "ready",
+     "state": "coupled"
+    },
+    {
+     "id": "par-auv",
+     "name": "auv",
+     "initState": "ready",
+     "state": "coupled"
+    },
+    {
+     "id": "par-aup",
+     "name": "aup",
+     "initState": "ready",
+     "state": "coupled"
+    },
+    {
+     "id": "par-fpk",
+     "name": "fpk",
+     "initState": "ready",
+     "state": "coupled"
+    },
+    {
+     "id": "par-hhs",
+     "name": "hhs",
+     "initState": "ready",
+     "state": "coupled"
+    }
+   ],
+   "playlists": []
+  },
+  "smartlight": {
+   "configurations": [
+    {
+     "id": "cfg",
+     "name": "configuration",
+     "brightness": 70,
+     "isFactoryDefault": true
+    }
+   ],
+   "settinggroups": [
+    {
+     "id": "sg-1",
+     "name": "settingGroup1",
+     "groupId": 1,
+     "isActivated": true,
+     "isSettable": true
+    },
+    {
+     "id": "sg-2",
+     "name": "settingGroup2",
+     "groupId": 2,
+     "isActivated": true,
+     "isSettable": true
+    },
+    {
+     "id": "sg-3",
+     "name": "settingGroup3",
+     "groupId": 3,
+     "isActivated": false,
+     "isSettable": true
+    }
+   ],
+   "purposes": [
+    {
+     "id": "pur-66",
+     "name": "purpose66",
+     "purposeId": 66
+    },
+    {
+     "id": "pur-67",
+     "name": "purpose67",
+     "purposeId": 67
+    },
+    {
+     "id": "pur-68",
+     "name": "purpose68",
+     "purposeId": 68
+    }
+   ],
+   "queuedpurposes": []
+  }
+ }
+}

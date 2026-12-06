@@ -1,0 +1,1051 @@
+{
+ "services": {
+  "navsystem": {
+   "systems": [
+    {
+     "id": "nav-main",
+     "name": "mainunit",
+     "status": "operable",
+     "softwareStatus": "up-to-date",
+     "databaseStatus": "up-to-date",
+     "databaseVersion": "EU 2024/25 (demo)",
+     "softwareVersion": "H55.93.22-demo",
+     "factoryResetStatus": "idle",
+     "isPsdActivated": true
+    }
+   ]
+  },
+  "guidance": {
+   "drivingContexts": [
+    {
+     "id": "car",
+     "name": "car",
+     "currentCarPosition": "/guidance/carPositions/car",
+     "announcementState": "idle",
+     "currentDrivingProfile": "normal",
+     "includedEngines": [
+      "electric"
+     ],
+     "currentLanes": [],
+     "localInformation": [
+      "/guidance/localInformation/li"
+     ],
+     "currentLocalInformation": "/guidance/localInformation/li",
+     "trailerHitchAvailable": false,
+     "personsInCarDetected": 1
+    }
+   ],
+   "carPositions": [
+    {
+     "id": "car",
+     "name": "car",
+     "mapMatchedLocation": "/places/locations/carpos",
+     "heading": 90.0,
+     "speed": 0.0,
+     "speedUnit": "kmPerHour",
+     "mapMatchingState": "on-road",
+     "daylight": false
+    }
+   ],
+   "maneuvers": [],
+   "lanes": [
+    {
+     "id": "lane-left-0",
+     "name": "lane",
+     "laneDirections": [
+      "/guidance/laneDirections/ld-left-0"
+     ],
+     "isExitLane": false,
+     "isForbidden": false,
+     "displayPriority": 0
+    },
+    {
+     "id": "lane-left-1",
+     "name": "lane",
+     "laneDirections": [
+      "/guidance/laneDirections/ld-left-1"
+     ],
+     "isExitLane": false,
+     "isForbidden": false,
+     "displayPriority": 1
+    },
+    {
+     "id": "lane-left-2",
+     "name": "lane",
+     "laneDirections": [
+      "/guidance/laneDirections/ld-left-2"
+     ],
+     "isExitLane": false,
+     "isForbidden": false,
+     "displayPriority": 2
+    },
+    {
+     "id": "lane-right-0",
+     "name": "lane",
+     "laneDirections": [
+      "/guidance/laneDirections/ld-right-0"
+     ],
+     "isExitLane": false,
+     "isForbidden": false,
+     "displayPriority": 0
+    },
+    {
+     "id": "lane-right-1",
+     "name": "lane",
+     "laneDirections": [
+      "/guidance/laneDirections/ld-right-1"
+     ],
+     "isExitLane": false,
+     "isForbidden": false,
+     "displayPriority": 1
+    },
+    {
+     "id": "lane-right-2",
+     "name": "lane",
+     "laneDirections": [
+      "/guidance/laneDirections/ld-right-2"
+     ],
+     "isExitLane": false,
+     "isForbidden": false,
+     "displayPriority": 2
+    }
+   ],
+   "laneDirections": [
+    {
+     "id": "ld-left-0",
+     "name": "left",
+     "type": "left",
+     "recommendation": "recommended"
+    },
+    {
+     "id": "ld-left-1",
+     "name": "straight",
+     "type": "straight",
+     "recommendation": "possible"
+    },
+    {
+     "id": "ld-left-2",
+     "name": "straight",
+     "type": "straight",
+     "recommendation": "not-possible"
+    },
+    {
+     "id": "ld-right-0",
+     "name": "straight",
+     "type": "straight",
+     "recommendation": "not-possible"
+    },
+    {
+     "id": "ld-right-1",
+     "name": "straight",
+     "type": "straight",
+     "recommendation": "possible"
+    },
+    {
+     "id": "ld-right-2",
+     "name": "right",
+     "type": "right",
+     "recommendation": "recommended"
+    }
+   ],
+   "localInformation": [
+    {
+     "id": "li",
+     "name": "DEU",
+     "drivingDirection": "right-hand",
+     "icon": ""
+    }
+   ],
+   "notifications": [],
+   "handledNotifications": []
+  },
+  "places": {
+   "locations": [
+    {
+     "id": "carpos",
+     "name": "Porschestraße",
+     "position": "52.42270,10.78650",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/geo-position",
+     "street": "/places/locationElements/le-10",
+     "zipcode": "/places/locationElements/le-11"
+    },
+    {
+     "id": "home",
+     "name": "Schillerstraße 12",
+     "position": "52.41820,10.77610",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-12",
+     "houseNumber": "/places/locationElements/le-13",
+     "zipcode": "/places/locationElements/le-11"
+    },
+    {
+     "id": "work",
+     "name": "Berliner Ring 2",
+     "position": "52.43160,10.77050",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-14",
+     "houseNumber": "/places/locationElements/le-15",
+     "zipcode": "/places/locationElements/le-11"
+    },
+    {
+     "id": "poi-autostadt",
+     "name": "Autostadt",
+     "position": "52.43160,10.79420",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-16",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-17",
+     "poiCategories": [
+      "/places/poiCategories/cat-sight"
+     ],
+     "phone": "+49 5361 400"
+    },
+    {
+     "id": "poi-hbf",
+     "name": "Wolfsburg Hauptbahnhof",
+     "position": "52.42910,10.78810",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-18",
+     "houseNumber": "/places/locationElements/le-15",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-19",
+     "poiCategories": [
+      "/places/poiCategories/cat-station"
+     ]
+    },
+    {
+     "id": "poi-phaeno",
+     "name": "phaeno",
+     "position": "52.42750,10.78760",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-18",
+     "houseNumber": "/places/locationElements/le-20",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-21",
+     "poiCategories": [
+      "/places/poiCategories/cat-sight"
+     ]
+    },
+    {
+     "id": "poi-chg-autostadt",
+     "name": "Charging park Autostadt",
+     "position": "52.43050,10.79600",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-16",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-22",
+     "poiCategories": [
+      "/places/poiCategories/cat-charging"
+     ]
+    },
+    {
+     "id": "poi-chg-allerpark",
+     "name": "Charging hub Allerpark",
+     "position": "52.43350,10.81200",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-23",
+     "zipcode": "/places/locationElements/le-24",
+     "poiName": "/places/locationElements/le-25",
+     "poiCategories": [
+      "/places/poiCategories/cat-charging"
+     ]
+    },
+    {
+     "id": "poi-ionity-a39",
+     "name": "IONITY Wolfsburg-Fallersleben (demo)",
+     "position": "52.37200,10.73500",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-26",
+     "zipcode": "/places/locationElements/le-27",
+     "poiName": "/places/locationElements/le-28",
+     "poiCategories": [
+      "/places/poiCategories/cat-charging",
+      "/places/poiCategories/cat-ionity"
+     ]
+    },
+    {
+     "id": "poi-park-nordkopf",
+     "name": "Parkhaus Nordkopf",
+     "position": "52.42900,10.78500",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-29",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-30",
+     "poiCategories": [
+      "/places/poiCategories/cat-parking"
+     ]
+    },
+    {
+     "id": "poi-rest-aqua",
+     "name": "Restaurant am Hafen (demo)",
+     "position": "52.43290,10.79480",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-31",
+     "houseNumber": "/places/locationElements/le-20",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-32",
+     "poiCategories": [
+      "/places/poiCategories/cat-restaurant"
+     ]
+    },
+    {
+     "id": "poi-hotel",
+     "name": "Hotel Stadtbrücke (demo)",
+     "position": "52.43300,10.79500",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-31",
+     "houseNumber": "/places/locationElements/le-20",
+     "zipcode": "/places/locationElements/le-11",
+     "poiName": "/places/locationElements/le-33",
+     "poiCategories": [
+      "/places/poiCategories/cat-hotel"
+     ]
+    },
+    {
+     "id": "poi-bs-hbf",
+     "name": "Braunschweig Hauptbahnhof",
+     "position": "52.25220,10.53970",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-34",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-18",
+     "houseNumber": "/places/locationElements/le-20",
+     "zipcode": "/places/locationElements/le-35",
+     "poiName": "/places/locationElements/le-36",
+     "poiCategories": [
+      "/places/poiCategories/cat-station"
+     ]
+    },
+    {
+     "id": "poi-h-hbf",
+     "name": "Hannover Hauptbahnhof",
+     "position": "52.37670,9.74100",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-37",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-38",
+     "houseNumber": "/places/locationElements/le-20",
+     "zipcode": "/places/locationElements/le-39",
+     "poiName": "/places/locationElements/le-40",
+     "poiCategories": [
+      "/places/poiCategories/cat-station"
+     ]
+    },
+    {
+     "id": "poi-brandenburger-tor",
+     "name": "Brandenburger Tor",
+     "position": "52.51630,13.37770",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-41",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-42",
+     "zipcode": "/places/locationElements/le-43",
+     "poiName": "/places/locationElements/le-44",
+     "poiCategories": [
+      "/places/poiCategories/cat-sight"
+     ]
+    },
+    {
+     "id": "fav-parents",
+     "name": "Großer Plan 1",
+     "position": "52.62530,10.08080",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-45",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-46",
+     "houseNumber": "/places/locationElements/le-20",
+     "zipcode": "/places/locationElements/le-47"
+    },
+    {
+     "id": "inc-a39-loc",
+     "name": "A39",
+     "position": "52.39500,10.75500",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-9",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-26",
+     "zipcode": "/places/locationElements/le-27"
+    },
+    {
+     "id": "inc-a2-loc",
+     "name": "A2",
+     "position": "52.35000,10.62000",
+     "country": "/places/locationElements/le-8",
+     "countryCode": "DEU",
+     "countryAbbreviation": "D",
+     "city": "/places/locationElements/le-34",
+     "validation": "valid",
+     "type": "/places/locationTypes/address",
+     "street": "/places/locationElements/le-48",
+     "zipcode": "/places/locationElements/le-49"
+    }
+   ],
+   "locationElements": [
+    {
+     "id": "le-1",
+     "name": "Charging station",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-2",
+     "name": "IONITY",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-3",
+     "name": "Parking",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-4",
+     "name": "Restaurant",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-5",
+     "name": "Hotel",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-6",
+     "name": "Sights",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-7",
+     "name": "Railway station",
+     "type": "poi-category"
+    },
+    {
+     "id": "le-8",
+     "name": "Deutschland",
+     "type": "country"
+    },
+    {
+     "id": "le-9",
+     "name": "Wolfsburg",
+     "type": "city"
+    },
+    {
+     "id": "le-10",
+     "name": "Porschestraße",
+     "type": "street"
+    },
+    {
+     "id": "le-11",
+     "name": "38440",
+     "type": "zip"
+    },
+    {
+     "id": "le-12",
+     "name": "Schillerstraße",
+     "type": "street"
+    },
+    {
+     "id": "le-13",
+     "name": "12",
+     "type": "housenumber"
+    },
+    {
+     "id": "le-14",
+     "name": "Berliner Ring",
+     "type": "street"
+    },
+    {
+     "id": "le-15",
+     "name": "2",
+     "type": "housenumber"
+    },
+    {
+     "id": "le-16",
+     "name": "Stadtbrücke",
+     "type": "street"
+    },
+    {
+     "id": "le-17",
+     "name": "Autostadt",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-18",
+     "name": "Willy-Brandt-Platz",
+     "type": "street"
+    },
+    {
+     "id": "le-19",
+     "name": "Wolfsburg Hauptbahnhof",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-20",
+     "name": "1",
+     "type": "housenumber"
+    },
+    {
+     "id": "le-21",
+     "name": "phaeno",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-22",
+     "name": "Charging park Autostadt",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-23",
+     "name": "Allerpark",
+     "type": "street"
+    },
+    {
+     "id": "le-24",
+     "name": "38448",
+     "type": "zip"
+    },
+    {
+     "id": "le-25",
+     "name": "Charging hub Allerpark",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-26",
+     "name": "A39",
+     "type": "street"
+    },
+    {
+     "id": "le-27",
+     "name": "38442",
+     "type": "zip"
+    },
+    {
+     "id": "le-28",
+     "name": "IONITY Wolfsburg-Fallersleben (demo)",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-29",
+     "name": "Nordkopf",
+     "type": "street"
+    },
+    {
+     "id": "le-30",
+     "name": "Parkhaus Nordkopf",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-31",
+     "name": "Parkstraße",
+     "type": "street"
+    },
+    {
+     "id": "le-32",
+     "name": "Restaurant am Hafen (demo)",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-33",
+     "name": "Hotel Stadtbrücke (demo)",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-34",
+     "name": "Braunschweig",
+     "type": "city"
+    },
+    {
+     "id": "le-35",
+     "name": "38102",
+     "type": "zip"
+    },
+    {
+     "id": "le-36",
+     "name": "Braunschweig Hauptbahnhof",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-37",
+     "name": "Hannover",
+     "type": "city"
+    },
+    {
+     "id": "le-38",
+     "name": "Ernst-August-Platz",
+     "type": "street"
+    },
+    {
+     "id": "le-39",
+     "name": "30159",
+     "type": "zip"
+    },
+    {
+     "id": "le-40",
+     "name": "Hannover Hauptbahnhof",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-41",
+     "name": "Berlin",
+     "type": "city"
+    },
+    {
+     "id": "le-42",
+     "name": "Pariser Platz",
+     "type": "street"
+    },
+    {
+     "id": "le-43",
+     "name": "10117",
+     "type": "zip"
+    },
+    {
+     "id": "le-44",
+     "name": "Brandenburger Tor",
+     "type": "poi-name"
+    },
+    {
+     "id": "le-45",
+     "name": "Celle",
+     "type": "city"
+    },
+    {
+     "id": "le-46",
+     "name": "Großer Plan",
+     "type": "street"
+    },
+    {
+     "id": "le-47",
+     "name": "29221",
+     "type": "zip"
+    },
+    {
+     "id": "le-48",
+     "name": "A2",
+     "type": "street"
+    },
+    {
+     "id": "le-49",
+     "name": "38110",
+     "type": "zip"
+    }
+   ],
+   "locationTypes": [
+    {
+     "id": "address",
+     "name": "address",
+     "type": "address",
+     "icon": ""
+    },
+    {
+     "id": "poi",
+     "name": "poi",
+     "type": "poi",
+     "icon": ""
+    },
+    {
+     "id": "geo-position",
+     "name": "geo-position",
+     "type": "geo-position",
+     "icon": ""
+    },
+    {
+     "id": "citycenter",
+     "name": "citycenter",
+     "type": "citycenter",
+     "icon": ""
+    }
+   ],
+   "locationSources": [
+    {
+     "id": "home-location",
+     "name": "home-location",
+     "sourceType": "home-location",
+     "icon": ""
+    },
+    {
+     "id": "work-location",
+     "name": "work-location",
+     "sourceType": "work-location",
+     "icon": ""
+    },
+    {
+     "id": "last-destinations",
+     "name": "last-destinations",
+     "sourceType": "last-destinations",
+     "icon": ""
+    },
+    {
+     "id": "favorite-locations",
+     "name": "favorite-locations",
+     "sourceType": "favorite-locations",
+     "icon": ""
+    },
+    {
+     "id": "database",
+     "name": "database",
+     "sourceType": "database",
+     "icon": ""
+    },
+    {
+     "id": "contact",
+     "name": "contact",
+     "sourceType": "contact",
+     "icon": ""
+    },
+    {
+     "id": "external",
+     "name": "external",
+     "sourceType": "external",
+     "icon": ""
+    }
+   ],
+   "poiCategories": [
+    {
+     "id": "cat-charging",
+     "name": "Charging station",
+     "staticID": "CATEGORY_CHARGING_STATION",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-1"
+    },
+    {
+     "id": "cat-ionity",
+     "name": "IONITY",
+     "staticID": "BRAND_CHARGING_STATION_IONITY",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-2"
+    },
+    {
+     "id": "cat-parking",
+     "name": "Parking",
+     "staticID": "CATEGORY_PARKING",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-3"
+    },
+    {
+     "id": "cat-restaurant",
+     "name": "Restaurant",
+     "staticID": "CATEGORY_RESTAURANT",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-4"
+    },
+    {
+     "id": "cat-hotel",
+     "name": "Hotel",
+     "staticID": "CATEGORY_HOTEL",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-5"
+    },
+    {
+     "id": "cat-sight",
+     "name": "Sights",
+     "staticID": "CATEGORY_SIGHTSEEING",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-6"
+    },
+    {
+     "id": "cat-station",
+     "name": "Railway station",
+     "staticID": "CATEGORY_RAILWAY_STATION",
+     "icon": "",
+     "nameInSystemLanguage": "/places/locationElements/le-7"
+    }
+   ],
+   "addressResolvers": [],
+   "searches": [],
+   "results": [],
+   "completions": [],
+   "registeredInfotainmentApps": [],
+   "infotainmentAppFunctionRequests": []
+  },
+  "routing": {
+   "routes": [],
+   "intermediateLocations": [],
+   "routeSections": [],
+   "travelInformation": []
+  },
+  "tripview": {
+   "trips": [],
+   "destinations": [],
+   "elements": []
+  },
+  "traffic": {
+   "incidents": [
+    {
+     "id": "inc-a39",
+     "name": "A39 congestion",
+     "type": "congestion",
+     "urgency": "urgent",
+     "messageText": "A39 Wolfsburg → Braunschweig: 4 km congestion between Wolfsburg-Fallersleben and Sandkamp",
+     "estimatedDelay": "PT12M",
+     "length": 4.0,
+     "lengthUnit": "km",
+     "location": "/places/locations/inc-a39-loc",
+     "priority": 2,
+     "valid": true,
+     "source": "TMC",
+     "received": "2026-10-24T07:55:00Z",
+     "expires": "2026-10-24T10:00:00Z"
+    },
+    {
+     "id": "inc-a2",
+     "name": "A2 roadworks",
+     "type": "roadworks",
+     "urgency": "medium",
+     "messageText": "A2 Hannover → Berlin: roadworks near Braunschweig-Nord, one lane closed",
+     "estimatedDelay": "PT5M",
+     "length": 2.5,
+     "lengthUnit": "km",
+     "location": "/places/locations/inc-a2-loc",
+     "priority": 3,
+     "valid": true,
+     "source": "TMC",
+     "received": "2026-10-23T18:00:00Z",
+     "expires": "2026-11-30T18:00:00Z"
+    }
+   ]
+  },
+  "navdata": {
+   "data": [
+    {
+     "id": "nd-user",
+     "name": "user1",
+     "profile": 1,
+     "user": "user1",
+     "contents": "/navdata/contents/nd-contents",
+     "settings": "/navdata/settings/nd-settings"
+    }
+   ],
+   "contents": [
+    {
+     "id": "nd-contents",
+     "name": "contents",
+     "homeLocation": "/navdata/navigationEntries/ne-home",
+     "workLocation": "/navdata/navigationEntries/ne-work",
+     "lastDestinations": [
+      "/navdata/navigationEntries/ne-last-bs",
+      "/navdata/navigationEntries/ne-last-han",
+      "/navdata/navigationEntries/ne-last-ber"
+     ],
+     "predictedDestinations": [
+      "/navdata/navigationEntries/ne-work"
+     ],
+     "favorites": "favorites",
+     "freeFavoriteMemory": 198,
+     "isFavoriteMemoryFull": false
+    }
+   ],
+   "navigationEntries": [
+    {
+     "id": "ne-home",
+     "name": "Home",
+     "type": "location",
+     "location": "/places/locations/home",
+     "createdOn": "2025-03-01T10:00:00Z"
+    },
+    {
+     "id": "ne-work",
+     "name": "Work",
+     "type": "location",
+     "location": "/places/locations/work",
+     "createdOn": "2025-03-01T10:01:00Z"
+    },
+    {
+     "id": "ne-last-bs",
+     "name": "Braunschweig Hauptbahnhof",
+     "type": "location",
+     "location": "/places/locations/poi-bs-hbf",
+     "usedOn": "2026-10-22T16:40:00Z"
+    },
+    {
+     "id": "ne-last-han",
+     "name": "Hannover Hauptbahnhof",
+     "type": "location",
+     "location": "/places/locations/poi-h-hbf",
+     "usedOn": "2026-10-18T09:15:00Z"
+    },
+    {
+     "id": "ne-last-ber",
+     "name": "Brandenburger Tor",
+     "type": "location",
+     "location": "/places/locations/poi-brandenburger-tor",
+     "usedOn": "2026-10-02T12:00:00Z"
+    },
+    {
+     "id": "ne-fav-parents",
+     "name": "Parents",
+     "type": "location",
+     "location": "/places/locations/fav-parents",
+     "collectionId": "favorites"
+    },
+    {
+     "id": "ne-fav-autostadt",
+     "name": "Autostadt",
+     "type": "location",
+     "location": "/places/locations/poi-autostadt",
+     "collectionId": "favorites"
+    }
+   ],
+   "importModalities": [],
+   "settings": [
+    {
+     "id": "nd-settings",
+     "name": "settings",
+     "isAvoidHighwaysActive": false,
+     "isAvoidTollRoadsActive": false,
+     "isAvoidFerriesActive": false,
+     "isAvoidTimeOrSeasonallyRestrictedActive": false,
+     "avoidVignetteRoads": false,
+     "isTrailerUsageActive": false,
+     "isDemoModeActive": false,
+     "isSystemMuted": false,
+     "isPredictedNavigationActive": true,
+     "isChargingStationFilterActive": false,
+     "rerouting": "automatic",
+     "voiceGuidance": "full",
+     "showTime": "arrival-time",
+     "showDistance": "final-destination",
+     "showPois": true,
+     "showTrafficEventsInMap": true,
+     "preferredChargingSpeed": "fast",
+     "remainingRangeAtDestination": 20,
+     "remainingRangeAtDestinationUnit": "percent"
+    }
+   ]
+  },
+  "maprenderer": {
+   "renderers": [
+    {
+     "id": "rnd-main",
+     "name": "mainunit",
+     "orientationMode": "drive",
+     "layers": [
+      "traffic"
+     ]
+    }
+   ],
+   "mapElements": []
+  },
+  "emulator": {
+   "controls": [
+    {
+     "id": "c-nav-demo",
+     "name": "navDemoRoute",
+     "group": "Navigation",
+     "label": "Start demo route (Autostadt)",
+     "kind": "button",
+     "action": "nav.demoRoute",
+     "order": 60
+    },
+    {
+     "id": "c-nav-stop",
+     "name": "navStop",
+     "group": "Navigation",
+     "label": "Stop guidance",
+     "kind": "button",
+     "action": "nav.stop",
+     "order": 61
+    },
+    {
+     "id": "c-nav-jam",
+     "name": "navJam",
+     "group": "Navigation",
+     "label": "Traffic jam ahead",
+     "kind": "button",
+     "action": "nav.incident",
+     "order": 62
+    },
+    {
+     "id": "c-nav-share",
+     "name": "navShare",
+     "group": "Navigation",
+     "label": "Phone sends destination",
+     "kind": "button",
+     "action": "nav.share",
+     "order": 63
+    },
+    {
+     "id": "c-nav-poi",
+     "name": "navTapPoi",
+     "group": "Navigation",
+     "label": "Tap POI (app side panel)",
+     "kind": "button",
+     "action": "nav.tapPoi",
+     "order": 64
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1017 @@
+{
+ "services": {
+  "hvac": {
+   "rows": [
+    {
+     "id": "r-front",
+     "name": "frontRow",
+     "location": "frontRow",
+     "systemActivation": "/hvac/switchControls/sc-sys-front",
+     "auxiliaryHeating": "/hvac/switchControls/sc-aux",
+     "zones": [
+      "/hvac/zones/z-fl",
+      "/hvac/zones/z-fr"
+     ]
+    },
+    {
+     "id": "r-rear",
+     "name": "rearRow1",
+     "location": "rearRow1",
+     "systemActivation": "/hvac/switchControls/sc-sys-rear",
+     "zones": [
+      "/hvac/zones/z-rear"
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "id": "z-fl",
+     "name": "frontRowLeftSide",
+     "location": "leftSide",
+     "memberOfRow": "/hvac/rows/r-front",
+     "temperature": "/hvac/valueControls/vc-tfl",
+     "autoMode": "/hvac/switchControls/sc-auto-fl",
+     "climatisationState": "/hvac/switchIndications/si-cs-fl",
+     "climatisationStateIntensity": "/hvac/valueIndications/vi-csi-fl",
+     "airVolumeManual": "/hvac/valueControls/vc-av-front",
+     "airVolumeRegulated": "/hvac/valueControls/vc-avr-front",
+     "autoModeAirVolume": "/hvac/switchControls/sc-autoav-front",
+     "climatisationStyle": "/hvac/switchControls/sc-style-front",
+     "airDistributionUp": "/hvac/switchControls/sc-ad-up",
+     "airDistributionBody": "/hvac/switchControls/sc-ad-body",
+     "airDistributionFootwell": "/hvac/switchControls/sc-ad-foot",
+     "airDistributionPresets": "/hvac/switchControls/sc-ad-preset",
+     "autoModeAirDistribution": "/hvac/switchControls/sc-autoad-front",
+     "ecoModeState": "/hvac/switchIndications/si-eco",
+     "seatClimatisationSetup": "/hvac/seats/seat-fl"
+    },
+    {
+     "id": "z-fr",
+     "name": "frontRowRightSide",
+     "location": "rightSide",
+     "memberOfRow": "/hvac/rows/r-front",
+     "temperature": "/hvac/valueControls/vc-tfr",
+     "autoMode": "/hvac/switchControls/sc-auto-fr",
+     "climatisationState": "/hvac/switchIndications/si-cs-fr",
+     "climatisationStateIntensity": "/hvac/valueIndications/vi-csi-fr",
+     "airVolumeManual": "/hvac/valueControls/vc-av-front",
+     "airVolumeRegulated": "/hvac/valueControls/vc-avr-front",
+     "autoModeAirVolume": "/hvac/switchControls/sc-autoav-front",
+     "climatisationStyle": "/hvac/switchControls/sc-style-front",
+     "airDistributionUp": "/hvac/switchControls/sc-ad-up",
+     "airDistributionBody": "/hvac/switchControls/sc-ad-body",
+     "airDistributionFootwell": "/hvac/switchControls/sc-ad-foot",
+     "airDistributionPresets": "/hvac/switchControls/sc-ad-preset",
+     "autoModeAirDistribution": "/hvac/switchControls/sc-autoad-front",
+     "ecoModeState": "/hvac/switchIndications/si-eco",
+     "seatClimatisationSetup": "/hvac/seats/seat-fr"
+    },
+    {
+     "id": "z-rear",
+     "name": "rearRow1FullRow",
+     "location": "fullRow",
+     "memberOfRow": "/hvac/rows/r-rear",
+     "temperature": "/hvac/valueControls/vc-trear",
+     "autoMode": "/hvac/switchControls/sc-auto-rear",
+     "climatisationState": "/hvac/switchIndications/si-cs-rear",
+     "climatisationStateIntensity": "/hvac/valueIndications/vi-csi-rear"
+    }
+   ],
+   "seats": [
+    {
+     "id": "seat-fl",
+     "name": "frontRowLeftSide",
+     "memberOfZone": "/hvac/zones/z-fl",
+     "seatHeatingState": "/hvac/switchControls/sc-sh-fl",
+     "seatHeatingLevel": "/hvac/valueControls/vc-shl-fl",
+     "seatVentilationState": "/hvac/switchControls/sc-sv-fl",
+     "seatVentilationLevel": "/hvac/valueControls/vc-svl-fl"
+    },
+    {
+     "id": "seat-fr",
+     "name": "frontRowRightSide",
+     "memberOfZone": "/hvac/zones/z-fr",
+     "seatHeatingState": "/hvac/switchControls/sc-sh-fr",
+     "seatHeatingLevel": "/hvac/valueControls/vc-shl-fr",
+     "seatVentilationState": "/hvac/switchControls/sc-sv-fr",
+     "seatVentilationLevel": "/hvac/valueControls/vc-svl-fr"
+    },
+    {
+     "id": "seat-rl",
+     "name": "rearRow1LeftSide",
+     "memberOfZone": "/hvac/zones/z-rear",
+     "seatHeatingState": "/hvac/switchControls/sc-sh-rl",
+     "seatHeatingLevel": "/hvac/valueControls/vc-shl-rl"
+    },
+    {
+     "id": "seat-rr",
+     "name": "rearRow1RightSide",
+     "memberOfZone": "/hvac/zones/z-rear",
+     "seatHeatingState": "/hvac/switchControls/sc-sh-rr",
+     "seatHeatingLevel": "/hvac/valueControls/vc-shl-rr"
+    }
+   ],
+   "generalSettings": [
+    {
+     "id": "gs",
+     "name": "generalSettings",
+     "aC": "/hvac/switchControls/sc-ac",
+     "aCMax": "/hvac/switchControls/sc-acmax",
+     "sync": "/hvac/switchControls/sc-sync",
+     "airCirculationManual": "/hvac/switchControls/sc-recirc",
+     "airCirculationAutomatic": "/hvac/switchControls/sc-recirc-auto",
+     "frontWindowHeater": "/hvac/switchControls/sc-fwh",
+     "frontWindowHeaterAutomatic": "/hvac/switchControls/sc-fwh-auto",
+     "rearWindowHeater": "/hvac/switchControls/sc-rwh",
+     "maxDefrost": "/hvac/switchControls/sc-defrost",
+     "steeringWheelHeaterCustomerActivation": "/hvac/switchControls/sc-swh",
+     "steeringWheelHeaterCustomerAutomatic": "/hvac/switchControls/sc-swh-auto",
+     "steeringWheelHeaterLinkedToSeatHeater": "/hvac/switchControls/sc-swh-link",
+     "steeringWheelHeaterState": "/hvac/switchControls/sc-swh-state",
+     "steeringWheelHeatingIntensity": "/hvac/valueControls/vc-swh-level",
+     "ecoModeAutomatic": "/hvac/switchControls/sc-eco-auto",
+     "climateErrorReasons": "/hvac/fieldIndications/fi-errors",
+     "viewRestrictionReason": null
+    }
+   ],
+   "intelligentFunctions": [
+    {
+     "id": "if",
+     "name": "intelligentFunctions",
+     "progress": "/hvac/valueIndications/vi-if-progress",
+     "defogging": "/hvac/switchControls/sc-if-defog",
+     "fastHeating": "/hvac/switchControls/sc-if-fastheat",
+     "fastCooling": "/hvac/switchControls/sc-if-fastcool",
+     "feetHeating": "/hvac/switchControls/sc-if-feetheat",
+     "handsHeating": "/hvac/switchControls/sc-if-hands",
+     "freshAir": "/hvac/switchControls/sc-if-fresh"
+    }
+   ],
+   "airQualities": [
+    {
+     "id": "aq-in",
+     "name": "airQualityInside",
+     "particleSensorLocation": "insideCar",
+     "fineParticlesDisplayable": true,
+     "amountOfFineParticles": "/hvac/valueIndications/vi-pm-in"
+    },
+    {
+     "id": "aq-out",
+     "name": "airQualityOutside",
+     "particleSensorLocation": "outsideCar",
+     "fineParticlesDisplayable": true,
+     "amountOfFineParticles": "/hvac/valueIndications/vi-pm-out"
+    }
+   ],
+   "parkheaterSettings": [
+    {
+     "id": "ph",
+     "name": "parkheaterSetting",
+     "heatingVentingActivity": "/hvac/switchControls/sc-ph-mode",
+     "heatingVentingStatus": "/hvac/switchIndications/si-ph-status",
+     "runningTime": "/hvac/valueControls/vc-ph-rt",
+     "targetTemperature": "/hvac/valueControls/vc-ph-temp",
+     "timer": [
+      "/hvac/valueControls/vc-ph-t1",
+      "/hvac/valueControls/vc-ph-t2",
+      "/hvac/valueControls/vc-ph-t3"
+     ],
+     "activeTimer": "/hvac/valueControls/vc-ph-t1",
+     "activeTimers": [],
+     "windowHeating": "/hvac/switchControls/sc-ph-wh",
+     "unlockClimating": "/hvac/switchControls/sc-ph-unlock",
+     "extendedConditioning": "/hvac/fieldControls/fc-ph-ext",
+     "failureReasons": "/hvac/fieldIndications/fi-ph-fail"
+    }
+   ],
+   "switchControls": [
+    {
+     "id": "sc-autoav-front",
+     "name": "autoModeAirVolumeFront",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-style-front",
+     "name": "climatisationStyleFront",
+     "switchValue": "medium",
+     "switchValueConfiguration": [
+      "weak",
+      "medium",
+      "strong"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ad-up",
+     "name": "airDistributionUpFront",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ad-body",
+     "name": "airDistributionBodyFront",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ad-foot",
+     "name": "airDistributionFootwellFront",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ad-preset",
+     "name": "airDistributionPresetsFront",
+     "switchValue": "bodyFootwell",
+     "switchValueConfiguration": [
+      "up",
+      "upFootwell",
+      "upBody",
+      "footwell",
+      "upBodyFootwell",
+      "bodyFootwell",
+      "body"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-autoad-front",
+     "name": "autoModeAirDistributionFront",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-auto-fl",
+     "name": "autoModeFrontRowLeftSide",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-auto-fr",
+     "name": "autoModeFrontRowRightSide",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-auto-rear",
+     "name": "autoModeRearRow1FullRow",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sh-fl",
+     "name": "seatHeatingStateFrontRowLeftSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sv-fl",
+     "name": "seatVentilationStateFrontRowLeftSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sh-fr",
+     "name": "seatHeatingStateFrontRowRightSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sv-fr",
+     "name": "seatVentilationStateFrontRowRightSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sh-rl",
+     "name": "seatHeatingStateRearRow1LeftSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sh-rr",
+     "name": "seatHeatingStateRearRow1RightSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sys-front",
+     "name": "systemActivationFront",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-aux",
+     "name": "auxiliaryHeating",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sys-rear",
+     "name": "systemActivationRear",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ac",
+     "name": "aC",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-acmax",
+     "name": "aCMax",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-sync",
+     "name": "sync",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-recirc",
+     "name": "airCirculationManual",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-recirc-auto",
+     "name": "airCirculationAutomatic",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fwh",
+     "name": "frontWindowHeater",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-fwh-auto",
+     "name": "frontWindowHeaterAutomatic",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-rwh",
+     "name": "rearWindowHeater",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-defrost",
+     "name": "maxDefrost",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-swh",
+     "name": "steeringWheelHeaterCustomerActivation",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-swh-auto",
+     "name": "steeringWheelHeaterCustomerAutomatic",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-swh-link",
+     "name": "steeringWheelHeaterLinkedToSeatHeater",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-swh-state",
+     "name": "steeringWheelHeaterState",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-eco-auto",
+     "name": "ecoModeAutomatic",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-if-defog",
+     "name": "defogging",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-if-fastheat",
+     "name": "fastHeating",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-if-fastcool",
+     "name": "fastCooling",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-if-feetheat",
+     "name": "feetHeating",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-if-hands",
+     "name": "handsHeating",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-if-fresh",
+     "name": "freshAir",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ph-mode",
+     "name": "heatingVentingActivity",
+     "switchValue": "heating",
+     "switchValueConfiguration": [
+      "heating",
+      "venting"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ph-wh",
+     "name": "windowHeating",
+     "switchValue": "on",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "sc-ph-unlock",
+     "name": "unlockClimating",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    }
+   ],
+   "switchIndications": [
+    {
+     "id": "si-eco",
+     "name": "ecoModeState",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "on",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "si-cs-fl",
+     "name": "climatisationStateFrontRowLeftSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "heating",
+      "cooling",
+      "venting",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "si-cs-fr",
+     "name": "climatisationStateFrontRowRightSide",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "heating",
+      "cooling",
+      "venting",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "si-cs-rear",
+     "name": "climatisationStateRearRow1FullRow",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "heating",
+      "cooling",
+      "venting",
+      "off"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "si-ph-status",
+     "name": "heatingVentingStatus",
+     "switchValue": "off",
+     "switchValueConfiguration": [
+      "heating",
+      "venting",
+      "off"
+     ],
+     "restrictionReason": null
+    }
+   ],
+   "valueControls": [
+    {
+     "id": "vc-av-front",
+     "name": "airVolumeManualFront",
+     "currentValue": 3,
+     "minValue": 1,
+     "maxValue": 7,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-avr-front",
+     "name": "airVolumeRegulatedFront",
+     "currentValue": 3,
+     "minValue": 1,
+     "maxValue": 7,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-tfl",
+     "name": "temperatureFrontLeft",
+     "currentValue": 21.5,
+     "minValue": 16,
+     "maxValue": 29.5,
+     "resolution": 0.5,
+     "restrictionReason": null,
+     "unitTemperature": "C",
+     "specialState": null,
+     "specialStateConfiguration": [
+      "low",
+      "high"
+     ]
+    },
+    {
+     "id": "vc-tfr",
+     "name": "temperatureFrontRight",
+     "currentValue": 21.5,
+     "minValue": 16,
+     "maxValue": 29.5,
+     "resolution": 0.5,
+     "restrictionReason": null,
+     "unitTemperature": "C",
+     "specialState": null,
+     "specialStateConfiguration": [
+      "low",
+      "high"
+     ]
+    },
+    {
+     "id": "vc-trear",
+     "name": "temperatureRearFull",
+     "currentValue": 21.0,
+     "minValue": 16,
+     "maxValue": 29.5,
+     "resolution": 0.5,
+     "restrictionReason": null,
+     "unitTemperature": "C",
+     "specialState": null,
+     "specialStateConfiguration": [
+      "low",
+      "high"
+     ]
+    },
+    {
+     "id": "vc-shl-fl",
+     "name": "seatHeatingLevelFrontRowLeftSide",
+     "currentValue": 2,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-svl-fl",
+     "name": "seatVentilationLevelFrontRowLeftSide",
+     "currentValue": 1,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-shl-fr",
+     "name": "seatHeatingLevelFrontRowRightSide",
+     "currentValue": 2,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-svl-fr",
+     "name": "seatVentilationLevelFrontRowRightSide",
+     "currentValue": 1,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-shl-rl",
+     "name": "seatHeatingLevelRearRow1LeftSide",
+     "currentValue": 2,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-shl-rr",
+     "name": "seatHeatingLevelRearRow1RightSide",
+     "currentValue": 2,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-swh-level",
+     "name": "steeringWheelHeatingIntensity",
+     "currentValue": 2,
+     "minValue": 1,
+     "maxValue": 3,
+     "resolution": 1,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-ph-t1",
+     "name": "timer1",
+     "specialState": "weekDays",
+     "specialStateConfiguration": [
+      "off",
+      "absoluteDate",
+      "weekDays"
+     ],
+     "timeValue": "07:15:00.000+02:00",
+     "dateValue": null,
+     "weekdays": [
+      "monday",
+      "wednesday",
+      "friday"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-ph-t2",
+     "name": "timer2",
+     "specialState": "absoluteDate",
+     "specialStateConfiguration": [
+      "off",
+      "absoluteDate",
+      "weekDays"
+     ],
+     "timeValue": "06:45:00.000+01:00",
+     "dateValue": "2026-10-30",
+     "weekdays": [],
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-ph-t3",
+     "name": "timer3",
+     "specialState": "off",
+     "specialStateConfiguration": [
+      "off",
+      "absoluteDate",
+      "weekDays"
+     ],
+     "timeValue": "08:00:00.000+02:00",
+     "dateValue": null,
+     "weekdays": [],
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-ph-rt",
+     "name": "runningTime",
+     "currentValue": 30,
+     "minValue": 10,
+     "maxValue": 60,
+     "resolution": 10,
+     "restrictionReason": null
+    },
+    {
+     "id": "vc-ph-temp",
+     "name": "targetTemperature",
+     "currentValue": 22,
+     "minValue": 16,
+     "maxValue": 29.5,
+     "resolution": 0.5,
+     "restrictionReason": null,
+     "unitTemperature": "C"
+    }
+   ],
+   "valueIndications": [
+    {
+     "id": "vi-csi-fl",
+     "name": "climatisationStateIntensityFrontRowLeftSide",
+     "currentValue": 0,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 1,
+     "restrictionReason": null,
+     "unitPercent": "percent"
+    },
+    {
+     "id": "vi-csi-fr",
+     "name": "climatisationStateIntensityFrontRowRightSide",
+     "currentValue": 0,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 1,
+     "restrictionReason": null,
+     "unitPercent": "percent"
+    },
+    {
+     "id": "vi-csi-rear",
+     "name": "climatisationStateIntensityRearRow1FullRow",
+     "currentValue": 0,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 1,
+     "restrictionReason": null,
+     "unitPercent": "percent"
+    },
+    {
+     "id": "vi-if-progress",
+     "name": "intelligentFunctionsProgress",
+     "currentValue": 0,
+     "minValue": 0,
+     "maxValue": 100,
+     "resolution": 1,
+     "restrictionReason": null,
+     "unitPercent": "percent"
+    },
+    {
+     "id": "vi-pm-in",
+     "name": "amountOfFineParticlesInside",
+     "currentValue": 8,
+     "minValue": 0,
+     "maxValue": 999,
+     "resolution": 1,
+     "restrictionReason": null,
+     "unitDensity": "microgramPerCubicMeter"
+    },
+    {
+     "id": "vi-pm-out",
+     "name": "amountOfFineParticlesOutside",
+     "currentValue": 18,
+     "minValue": 0,
+     "maxValue": 999,
+     "resolution": 1,
+     "restrictionReason": null,
+     "unitDensity": "microgramPerCubicMeter"
+    }
+   ],
+   "fieldControls": [
+    {
+     "id": "fc-ph-ext",
+     "name": "extendedConditioning",
+     "fieldValue": [
+      "frontRowLeftSide",
+      "seatHeater"
+     ],
+     "fieldValueConfiguration": [
+      "frontRowLeftSide",
+      "frontRowRightSide",
+      "rearRow1LeftSide",
+      "rearRow1RightSide",
+      "frontWindowHeater",
+      "rearWindowHeater",
+      "seatHeater",
+      "steeringWheelHeater",
+      "mirrorHeater"
+     ],
+     "restrictionReason": null
+    }
+   ],
+   "fieldIndications": [
+    {
+     "id": "fi-errors",
+     "name": "climateErrorReasons",
+     "fieldValue": [],
+     "fieldValueConfiguration": [
+      "heatingOutputDeficit",
+      "coolingOutputDeficit"
+     ],
+     "restrictionReason": null
+    },
+    {
+     "id": "fi-ph-fail",
+     "name": "failureReasons",
+     "fieldValue": [],
+     "fieldValueConfiguration": [
+      "frontRowLeftSide",
+      "frontRowRightSide",
+      "frontWindowHeater",
+      "rearWindowHeater",
+      "seatHeater",
+      "steeringWheelHeater"
+     ],
+     "restrictionReason": null
+    }
+   ],
+   "views": []
+  },
+  "emulator": {
+   "controls": [
+    {
+     "id": "c-cli-cabin",
+     "name": "cabinTemp",
+     "group": "Climate",
+     "label": "Cabin temperature",
+     "kind": "readout",
+     "field": "cabinTemp",
+     "unit": "°C",
+     "order": 60
+    },
+    {
+     "id": "c-cli-pm",
+     "name": "outsideParticles",
+     "group": "Climate",
+     "label": "Fine particles outside",
+     "kind": "slider",
+     "field": "outsideParticles",
+     "min": 0,
+     "max": 150,
+     "step": 1,
+     "unit": "µg/m³",
+     "order": 61
+    },
+    {
+     "id": "c-cli-aux",
+     "name": "auxHeating",
+     "group": "Climate",
+     "label": "Aux heating (key fob)",
+     "kind": "button",
+     "action": "auxHeatingToggle",
+     "buttonLabel": "Start/stop",
+     "order": 62
+    }
+   ]
+  }
+ }
+}

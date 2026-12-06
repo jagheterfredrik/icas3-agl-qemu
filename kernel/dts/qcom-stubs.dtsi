@@ -1,0 +1,41 @@
+/*
+ * Minimal Qualcomm nodes the 4.4 msm kernel dereferences unconditionally.
+ * Appended to QEMU's generated virt DTB by run.sh. Addresses below 0x8000000
+ * land in QEMU's (empty) flash window, so reads are harmless.
+ */
+/ {
+	/* HAB (QNX<->Linux channel): known VM id but no mmid groups, so no
+	 * physical channels are created and nothing touches QVM shared memory.
+	 * Clients get open errors instead of the kernel oopsing. */
+	qcom,hab {
+		compatible = "qcom,hab";
+		vmid = <2>;
+	};
+
+	qcom-stubs {
+		compatible = "simple-bus";
+		#address-cells = <1>;
+		#size-cells = <1>;
+		ranges = <0x0 0x0 0x0 0x08000000>;
+
+		/* boot_stats.c: boot markers read the MPM sleep counter */
+		qcom,mpm2-sleep-counter@4a3000 {
+			compatible = "qcom,mpm2-sleep-counter";
+			reg = <0x4a3000 0x1000>;
+			clock-frequency = <0x8000>;
+		};
+
+		qcom,msm-imem@66bf000 {
+			compatible = "qcom,msm-imem";
+			reg = <0x66bf000 0x1000>;
+			ranges = <0x0 0x66bf000 0x1000>;
+			#address-cells = <1>;
+			#size-cells = <1>;
+
+			boot_stats@6b0 {
+				compatible = "qcom,msm-imem-boot_stats";
+				reg = <0x6b0 0x20>;
+			};
+		};
+	};
+};

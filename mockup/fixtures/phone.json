@@ -1,0 +1,635 @@
+{
+ "services": {
+  "basicphonecall": {
+   "callStates": [
+    {
+     "id": "cs",
+     "name": "callState",
+     "callIsAllowed": true
+    }
+   ],
+   "calls": []
+  },
+  "phone": {
+   "instances": [
+    {
+     "id": "ph1",
+     "name": "Pixel 8",
+     "devices": "/phoneconnectionmanager/devices/dev1",
+     "registerState": "registered",
+     "signalStrength": 4,
+     "batteryChargeValue": 72,
+     "batteryStatus": "normal",
+     "handsFreeState": "handsFree",
+     "micMuteState": "unmuted",
+     "numberOfNewMissedCalls": 1,
+     "mailBoxNumber": "+491773333",
+     "supportedFeatures": [
+      "inbandRinging",
+      "rejectCall",
+      "3wayCall"
+     ],
+     "multiPartyCalls": "on",
+     "artificialWideBandSpeech": "on",
+     "phoneReminder": "on"
+    }
+   ],
+   "calls": [],
+   "callStateTransitions": [],
+   "conferences": [],
+   "dtmfTones": [],
+   "callStackEntries": [
+    {
+     "id": "cse-1",
+     "name": "missed",
+     "callStacksType": "missed",
+     "phoneNumber": "+4917623456789",
+     "timeStamp": "2026-10-24T07:42:00Z"
+    },
+    {
+     "id": "cse-2",
+     "name": "dialed",
+     "callStacksType": "dialed",
+     "phoneNumber": "+46701234567",
+     "timeStamp": "2026-10-23T18:05:00Z"
+    },
+    {
+     "id": "cse-3",
+     "name": "received",
+     "callStacksType": "received",
+     "phoneNumber": "+4953611234",
+     "timeStamp": "2026-10-23T11:30:00Z"
+    }
+   ],
+   "serviceNumbers": [
+    {
+     "id": "sn-emergency",
+     "name": "emergency",
+     "typeOfCall": "emergency",
+     "serviceNumber": "112"
+    },
+    {
+     "id": "sn-breakdown",
+     "name": "breakdown",
+     "typeOfCall": "breakdown",
+     "serviceNumber": "+498001234567"
+    }
+   ],
+   "favoriteEntries": [
+    {
+     "id": "fe-1",
+     "name": "Anna",
+     "favoriteType": "synced",
+     "phoneNumber": "+46701234567"
+    }
+   ]
+  },
+  "phoneconnectionmanager": {
+   "devices": [
+    {
+     "id": "dev1",
+     "name": "Pixel 8",
+     "bluetoothDeviceAddress": "A4:C3:F0:12:34:56",
+     "bluetoothDeviceClass": "phone",
+     "foregroundPhone": true,
+     "vendorId": "0x18D1",
+     "productId": "0x4EE1",
+     "version": "14",
+     "services": [
+      "/phoneconnectionmanager/services/dev1-hfp",
+      "/phoneconnectionmanager/services/dev1-a2dp",
+      "/phoneconnectionmanager/services/dev1-msg",
+      "/phoneconnectionmanager/services/dev1-ab",
+      "/phoneconnectionmanager/services/dev1-aa"
+     ]
+    },
+    {
+     "id": "dev2",
+     "name": "iPhone 15",
+     "bluetoothDeviceAddress": "F0:99:B6:65:43:21",
+     "bluetoothDeviceClass": "phone",
+     "foregroundPhone": false,
+     "services": [
+      "/phoneconnectionmanager/services/dev2-hfp",
+      "/phoneconnectionmanager/services/dev2-cp"
+     ]
+    }
+   ],
+   "services": [
+    {
+     "id": "dev1-hfp",
+     "name": "hfp",
+     "type": "hfp",
+     "connectionState": "connected",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "lastConnected": true
+    },
+    {
+     "id": "dev1-a2dp",
+     "name": "a2dp",
+     "type": "a2dp",
+     "connectionState": "connected",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "lastConnected": true
+    },
+    {
+     "id": "dev1-msg",
+     "name": "messaging",
+     "type": "messaging",
+     "connectionState": "connected",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "lastConnected": true
+    },
+    {
+     "id": "dev1-ab",
+     "name": "addressbook",
+     "type": "addressbook",
+     "connectionState": "connected",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "lastConnected": true
+    },
+    {
+     "id": "dev1-aa",
+     "name": "androidAutoWireless",
+     "type": "androidAutoWireless",
+     "connectionState": "disconnected",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "lastConnected": false
+    },
+    {
+     "id": "dev2-hfp",
+     "name": "hfp",
+     "type": "hfp",
+     "connectionState": "disconnected",
+     "device": "/phoneconnectionmanager/devices/dev2",
+     "lastConnected": false
+    },
+    {
+     "id": "dev2-cp",
+     "name": "carplayWireless",
+     "type": "carplayWireless",
+     "connectionState": "disconnected",
+     "device": "/phoneconnectionmanager/devices/dev2",
+     "lastConnected": false
+    }
+   ],
+   "properties": [
+    {
+     "id": "pcm-props",
+     "name": "properties",
+     "friendlyName": "ID.4 4242",
+     "bluetoothState": "on",
+     "bluetoothDiscoverableMode": "off",
+     "automaticReconnectStatus": "on"
+    }
+   ],
+   "connections": [],
+   "deviceLists": [
+    {
+     "id": "dl-known",
+     "name": "known",
+     "type": "known",
+     "devices": [
+      "/phoneconnectionmanager/devices/dev1",
+      "/phoneconnectionmanager/devices/dev2"
+     ]
+    }
+   ]
+  },
+  "addressbook": {
+   "instances": [
+    {
+     "id": "ab1",
+     "name": "Pixel 8",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "sortOrder": "FIRSTNAME_LASTNAME",
+     "timestamp": "2026-10-24T06:30:00Z",
+     "featureList": []
+    }
+   ],
+   "contacts": [
+    {
+     "id": "ct-anna",
+     "name": "Anna Berg",
+     "picture": "",
+     "addressBook": "/addressbook/instances/ab1",
+     "telNumbers": [
+      "/addressbook/phoneNumbers/ct-anna-n0"
+     ],
+     "emailAddresses": [
+      "/addressbook/emailAddresses/ct-anna-m0"
+     ],
+     "numberOfPhoneNumbers": 1,
+     "numberOfEmailAddresses": 1,
+     "numberOfLocations": 0,
+     "locations": [],
+     "viewType": [
+      "/addressbook/viewTypes/vt-phone"
+     ],
+     "firstname": "Anna",
+     "lastname": "Berg"
+    },
+    {
+     "id": "ct-jonas",
+     "name": "Jonas Fischer",
+     "picture": "",
+     "addressBook": "/addressbook/instances/ab1",
+     "telNumbers": [
+      "/addressbook/phoneNumbers/ct-jonas-n0",
+      "/addressbook/phoneNumbers/ct-jonas-n1"
+     ],
+     "emailAddresses": [],
+     "numberOfPhoneNumbers": 2,
+     "numberOfEmailAddresses": 0,
+     "numberOfLocations": 0,
+     "locations": [],
+     "viewType": [
+      "/addressbook/viewTypes/vt-phone"
+     ],
+     "firstname": "Jonas",
+     "lastname": "Fischer",
+     "organization": "Autohaus Fischer"
+    },
+    {
+     "id": "ct-mia",
+     "name": "Mia Schulz",
+     "picture": "",
+     "addressBook": "/addressbook/instances/ab1",
+     "telNumbers": [
+      "/addressbook/phoneNumbers/ct-mia-n0"
+     ],
+     "emailAddresses": [
+      "/addressbook/emailAddresses/ct-mia-m0"
+     ],
+     "numberOfPhoneNumbers": 1,
+     "numberOfEmailAddresses": 1,
+     "numberOfLocations": 0,
+     "locations": [],
+     "viewType": [
+      "/addressbook/viewTypes/vt-phone"
+     ],
+     "firstname": "Mia",
+     "lastname": "Schulz"
+    },
+    {
+     "id": "ct-lukas",
+     "name": "Lukas Wagner",
+     "picture": "",
+     "addressBook": "/addressbook/instances/ab1",
+     "telNumbers": [
+      "/addressbook/phoneNumbers/ct-lukas-n0"
+     ],
+     "emailAddresses": [],
+     "numberOfPhoneNumbers": 1,
+     "numberOfEmailAddresses": 0,
+     "numberOfLocations": 0,
+     "locations": [],
+     "viewType": [
+      "/addressbook/viewTypes/vt-phone"
+     ],
+     "firstname": "Lukas",
+     "lastname": "Wagner"
+    },
+    {
+     "id": "ct-sofia",
+     "name": "Sofia Lindqvist",
+     "picture": "",
+     "addressBook": "/addressbook/instances/ab1",
+     "telNumbers": [
+      "/addressbook/phoneNumbers/ct-sofia-n0"
+     ],
+     "emailAddresses": [],
+     "numberOfPhoneNumbers": 1,
+     "numberOfEmailAddresses": 0,
+     "numberOfLocations": 0,
+     "locations": [],
+     "viewType": [
+      "/addressbook/viewTypes/vt-phone"
+     ],
+     "firstname": "Sofia",
+     "lastname": "Lindqvist"
+    },
+    {
+     "id": "ct-service",
+     "name": "Volkswagen Service (demo)",
+     "picture": "",
+     "addressBook": "/addressbook/instances/ab1",
+     "telNumbers": [
+      "/addressbook/phoneNumbers/ct-service-n0"
+     ],
+     "emailAddresses": [],
+     "numberOfPhoneNumbers": 1,
+     "numberOfEmailAddresses": 0,
+     "numberOfLocations": 0,
+     "locations": [],
+     "viewType": [
+      "/addressbook/viewTypes/vt-phone"
+     ],
+     "organization": "Volkswagen Service (demo)"
+    }
+   ],
+   "phoneNumbers": [
+    {
+     "id": "ct-anna-n0",
+     "name": "+46701234567",
+     "telNumber": "+46701234567",
+     "telNumberType": "cell",
+     "normNumber": "+46701234567",
+     "index": 0,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-anna",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-jonas-n0",
+     "name": "+4953611234",
+     "telNumber": "+4953611234",
+     "telNumberType": "work",
+     "normNumber": "+4953611234",
+     "index": 0,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-jonas",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-jonas-n1",
+     "name": "+4915112345678",
+     "telNumber": "+4915112345678",
+     "telNumberType": "cell",
+     "normNumber": "+4915112345678",
+     "index": 1,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-jonas",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-mia-n0",
+     "name": "+4917623456789",
+     "telNumber": "+4917623456789",
+     "telNumberType": "cell",
+     "normNumber": "+4917623456789",
+     "index": 0,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-mia",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-lukas-n0",
+     "name": "+4953619876",
+     "telNumber": "+4953619876",
+     "telNumberType": "home",
+     "normNumber": "+4953619876",
+     "index": 0,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-lukas",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-sofia-n0",
+     "name": "+46709876543",
+     "telNumber": "+46709876543",
+     "telNumberType": "cell",
+     "normNumber": "+46709876543",
+     "index": 0,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-sofia",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-service-n0",
+     "name": "+498001234567",
+     "telNumber": "+498001234567",
+     "telNumberType": "work",
+     "normNumber": "+498001234567",
+     "index": 0,
+     "parentType": "CONTACT",
+     "parent": "/addressbook/contacts/ct-service",
+     "addressBook": "/addressbook/instances/ab1"
+    }
+   ],
+   "emailAddresses": [
+    {
+     "id": "ct-anna-m0",
+     "name": "anna.berg@example.com",
+     "emailAddress": "anna.berg@example.com",
+     "index": 0,
+     "contact": "/addressbook/contacts/ct-anna",
+     "addressBook": "/addressbook/instances/ab1"
+    },
+    {
+     "id": "ct-mia-m0",
+     "name": "mia@example.org",
+     "emailAddress": "mia@example.org",
+     "index": 0,
+     "contact": "/addressbook/contacts/ct-mia",
+     "addressBook": "/addressbook/instances/ab1"
+    }
+   ],
+   "viewTypes": [
+    {
+     "id": "vt-phone",
+     "name": "phone",
+     "type": "phone"
+    },
+    {
+     "id": "vt-email",
+     "name": "email",
+     "type": "email"
+    },
+    {
+     "id": "vt-loc",
+     "name": "loc",
+     "type": "loc"
+    },
+    {
+     "id": "vt-all",
+     "name": "all",
+     "type": "all"
+    }
+   ],
+   "searches": [],
+   "searchResults": [],
+   "downloads": [
+    {
+     "id": "dl1",
+     "name": "download",
+     "addressBook": "/addressbook/instances/ab1",
+     "state": "finishedContacts_Unchanged",
+     "contactCount": 6,
+     "maxContactCount": 5000
+    }
+   ]
+  },
+  "bluetoothmessageaccess": {
+   "instances": [
+    {
+     "id": "bma1",
+     "name": "Pixel 8",
+     "device": "/phoneconnectionmanager/devices/dev1",
+     "capabilities": [
+      "shortMessageService",
+      "notifications"
+     ],
+     "settingShortMessageService": true,
+     "settingEmailService": false,
+     "settingMessagingNotifications": true
+    }
+   ],
+   "accounts": [
+    {
+     "id": "acc-sms",
+     "name": "SMS",
+     "type": "shortMessageService",
+     "instance": "/bluetoothmessageaccess/instances/bma1"
+    }
+   ],
+   "folders": [
+    {
+     "id": "f-inbox",
+     "name": "inbox",
+     "folderType": "inbox",
+     "folderName": "Inbox",
+     "account": "/bluetoothmessageaccess/accounts/acc-sms"
+    },
+    {
+     "id": "f-sent",
+     "name": "sent",
+     "folderType": "sent",
+     "folderName": "Sent",
+     "account": "/bluetoothmessageaccess/accounts/acc-sms"
+    }
+   ],
+   "messages": [
+    {
+     "id": "msg-1",
+     "name": "msg-1",
+     "subject": "",
+     "body": "Running 10 min late, see you at the station!",
+     "sendersAddress": "+46701234567",
+     "recipientsToAddress": [
+      "me"
+     ],
+     "timeStamp": "2026-10-24T07:50:00Z",
+     "readState": "unread",
+     "priority": "normal",
+     "isAttachmentAvailable": false,
+     "folder": "/bluetoothmessageaccess/folders/f-inbox",
+     "account": "/bluetoothmessageaccess/accounts/acc-sms"
+    },
+    {
+     "id": "msg-2",
+     "name": "msg-2",
+     "subject": "",
+     "body": "Your car is ready for pick-up.",
+     "sendersAddress": "+4953611234",
+     "recipientsToAddress": [
+      "me"
+     ],
+     "timeStamp": "2026-10-23T15:10:00Z",
+     "readState": "read",
+     "priority": "normal",
+     "isAttachmentAvailable": false,
+     "folder": "/bluetoothmessageaccess/folders/f-inbox",
+     "account": "/bluetoothmessageaccess/accounts/acc-sms"
+    }
+   ],
+   "conversations": [],
+   "sendMessages": [],
+   "deleteMessages": [],
+   "payloadExtractions": []
+  },
+  "smartphoneintegration": {
+   "smartphoneIntegrationSessions": [
+    {
+     "id": "sis",
+     "name": "session",
+     "technology": "",
+     "screenOwner": "hmi",
+     "deviceLocked": false,
+     "playbackState": "stopped",
+     "videoAvailable": false,
+     "currentPlayback": "/smartphoneintegration/playbackItems/pb1"
+    }
+   ],
+   "playbackItems": [
+    {
+     "id": "pb1",
+     "name": "pb1",
+     "title": "Blinding Lights",
+     "artist": "The Weeknd",
+     "album": "After Hours",
+     "genre": "Pop",
+     "cover": "",
+     "duration": 200,
+     "currentPlayPosition": 0
+    }
+   ],
+   "keyEvents": [],
+   "notifications": [],
+   "apps": []
+  },
+  "emulator": {
+   "controls": [
+    {
+     "id": "c-ph-incoming",
+     "name": "phoneIncoming",
+     "group": "Phone",
+     "label": "Simulate incoming call",
+     "kind": "button",
+     "action": "phone.incoming",
+     "order": 70
+    },
+    {
+     "id": "c-ph-accept",
+     "name": "phoneAccept",
+     "group": "Phone",
+     "label": "Accept call",
+     "kind": "button",
+     "action": "phone.accept",
+     "order": 71
+    },
+    {
+     "id": "c-ph-hangup",
+     "name": "phoneHangup",
+     "group": "Phone",
+     "label": "Hang up",
+     "kind": "button",
+     "action": "phone.hangup",
+     "order": 72
+    },
+    {
+     "id": "c-ph-sms",
+     "name": "phoneSms",
+     "group": "Phone",
+     "label": "Receive SMS",
+     "kind": "button",
+     "action": "phone.sms",
+     "order": 73
+    },
+    {
+     "id": "c-ph-connected",
+     "name": "phoneConnected",
+     "group": "Phone",
+     "label": "Phone connected",
+     "kind": "toggle",
+     "field": "phoneConnected",
+     "order": 74
+    },
+    {
+     "id": "c-ph-projection",
+     "name": "projection",
+     "group": "Phone",
+     "label": "Smartphone projection",
+     "kind": "select",
+     "field": "projection",
+     "options": [
+      "none",
+      "androidAuto",
+      "carplay"
+     ],
+     "order": 75
+    }
+   ]
+  }
+ }
+}

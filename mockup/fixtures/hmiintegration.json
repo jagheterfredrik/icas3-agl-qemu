@@ -1,0 +1,11 @@
+{
+  "service": "hmiintegration",
+  "description": "HMI look & feel: day/night, proximity, ambient colours, version, skin",
+  "resources": {
+    "dayNight":     [{"id": "dn", "name": "nightmode"}],
+    "proximity":    [{"id": "px", "name": "inactive"}],
+    "ambientLight": [{"id": "al", "name": "ambientLight", "hmi": true, "hmiColor": "#43C8FF", "hmi2": true, "hmiColor2": "#00F4FF"}],
+    "version":      [{"id": "ver", "name": "H55.93.22"}],
+    "skin":         [{"id": "skin", "name": "VW_HMI1X_Regular_1920x1080"}]
+  }
+}

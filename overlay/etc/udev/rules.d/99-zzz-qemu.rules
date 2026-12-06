@@ -1,0 +1,4 @@
+# QEMU: let Weston (sint_sec_weston, group video) open the framebuffer and
+# the virtual USB keyboard/tablet. Smack "*" so any label may access them.
+KERNEL=="fb[0-9]*", GROUP="video", MODE="0660", SECLABEL{smack}="*"
+SUBSYSTEM=="input", KERNEL=="event*", GROUP="video", MODE="0660", SECLABEL{smack}="*"

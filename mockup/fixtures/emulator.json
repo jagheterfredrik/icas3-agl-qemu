@@ -1,0 +1,24 @@
+{
+  "service": "emulator",
+  "description": "EMULATOR ONLY — simulation state and the control panel. Does not exist on a car.",
+  "resources": {
+    "state": [{"id": "sim", "name": "sim",
+      "gear": "P", "driving": false, "speed": 0, "targetSpeed": 50,
+      "soc": 74, "plugged": false, "charging": false,
+      "outsideTemp": 12.5, "dayNight": "night", "proximity": false, "ambientColor": "#43C8FF",
+      "lat": 52.4227, "lon": 10.7865, "heading": 90,
+      "doorOpen": false, "timeScale": 1}],
+    "controls": [
+      {"id": "c-gear", "name": "gear", "group": "Drive", "label": "Gear", "kind": "select", "field": "gear", "options": ["P", "R", "N", "D"], "order": 10},
+      {"id": "c-driving", "name": "driving", "group": "Drive", "label": "Auto-drive", "kind": "toggle", "field": "driving", "order": 11},
+      {"id": "c-target", "name": "targetSpeed", "group": "Drive", "label": "Cruise speed", "kind": "slider", "field": "targetSpeed", "min": 0, "max": 180, "step": 5, "unit": "km/h", "order": 12},
+      {"id": "c-door", "name": "doorOpen", "group": "Drive", "label": "Driver door open", "kind": "toggle", "field": "doorOpen", "order": 13},
+      {"id": "c-temp", "name": "outsideTemp", "group": "Environment", "label": "Outside temp", "kind": "slider", "field": "outsideTemp", "min": -25, "max": 45, "step": 0.5, "unit": "°C", "order": 30},
+      {"id": "c-day", "name": "dayNight", "group": "Display", "label": "Day / night", "kind": "select", "field": "dayNight", "options": ["day", "night"], "order": 40},
+      {"id": "c-prox", "name": "proximity", "group": "Display", "label": "Hand approaching", "kind": "toggle", "field": "proximity", "order": 41},
+      {"id": "c-amb", "name": "ambientColor", "group": "Display", "label": "Ambient colour", "kind": "color", "field": "ambientColor", "order": 42},
+      {"id": "c-scale", "name": "timeScale", "group": "Simulation", "label": "Time speed-up", "kind": "select", "field": "timeScale", "options": [1, 10, 60], "order": 90}
+    ],
+    "actions": []
+  }
+}

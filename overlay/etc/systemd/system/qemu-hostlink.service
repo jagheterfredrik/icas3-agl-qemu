@@ -1,0 +1,11 @@
+# QEMU: keep eth0's address and the forwarded ports open (see hostlink.sh).
+[Unit]
+Description=QEMU host link (eth0 address, forwarded ports)
+DefaultDependencies=no
+
+[Service]
+ExecStart=/usr/lib/qemu/hostlink.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

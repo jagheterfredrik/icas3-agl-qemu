@@ -1,0 +1,77 @@
+{
+  "services": {
+    "UnitMaster": {
+      "units": [{"id": "u1", "name": "units",
+        "distanceUnit": "km", "distanceUnitConfiguration": ["km", "miles"],
+        "speedUnit": "kmPerHour", "speedUnitTachometer": "kmPerHour", "speedUnitConfiguration": ["kmPerHour", "milesPerHour"],
+        "temperatureUnit": "C", "temperatureUnitConfiguration": ["C", "F"],
+        "timeFormat": "h24", "timeFormatConfiguration": ["h12", "h24"],
+        "dateFormat": "ddmmyyyy", "dateFormatConfiguration": ["ddmmyyyy", "mmddyyyy", "yyyymmdd"],
+        "volumeUnit": "liter", "volumeUnitConfiguration": ["liter", "gallonUK", "gallonUSA"],
+        "pressureUnit": "bar", "pressureUnitConfiguration": ["bar", "psi", "kPa"],
+        "massUnit": "kg", "massUnitConfiguration": ["kg", "lbs"],
+        "consumptionUnit": "literPer100km", "consumptionUnitConfiguration": ["literPer100km", "kmPerLiter", "milesPerGallonUK", "milesPerGallonUSA"],
+        "consumptionUnitElectr": "kWhPer100Km", "consumptionUnitElectrConfiguration": ["kWhPer100Km", "kmPerKWh", "kwhPer100Miles", "milesPerKWh", "MPGe"],
+        "consumptionUnitGas": "kgPer100Km", "consumptionUnitGasConfiguration": ["kgPer100Km", "kmPerKg", "milesPerKg"]}]
+    },
+    "Time": {
+      "times": [
+        {"id": "t-cust", "name": "CustomerTime", "type": "CustomerTime", "date": "2026-10-24", "time": "12:00:00"},
+        {"id": "t-utc", "name": "UTC", "type": "UTC", "date": "2026-10-24", "time": "10:00:00"}],
+      "timeSettings": [{"id": "ts", "name": "timeSettings", "timeMode": "Automatic", "timeZoneOffset": 120, "dstActive": true}]
+    },
+    "usermanagement": {
+      "users": [
+        {"id": "u-alex", "name": "Alex", "userRole": "primaryUser", "idpUserId": "emu-idp-0001", "authenticationLevel": "level3", "isLocked": false, "userImage": "/userimages/images/img-alex", "creationOrder": 1},
+        {"id": "u-sam", "name": "Sam", "userRole": "secondaryUser", "idpUserId": "emu-idp-0002", "authenticationLevel": "level2", "isLocked": false, "userImage": "/userimages/images/img-sam", "creationOrder": 2},
+        {"id": "u-guest", "name": "Guest", "userRole": "anonymousGuestUser", "isLocked": false, "creationOrder": 3}],
+      "userContexts": [{"id": "ctx", "name": "userContext", "activeUser": "/usermanagement/users/u-alex", "multipleUsage": false, "isFallbackMode": false, "isHMIReady": true}],
+      "processes": []
+    },
+    "userimages": {
+      "images": [
+        {"id": "img-alex", "name": "Alex", "initials": "A", "idpUserId": "emu-idp-0001", "cdnPath": "", "eTag": 1},
+        {"id": "img-sam", "name": "Sam", "initials": "S", "idpUserId": "emu-idp-0002", "cdnPath": "", "eTag": 1}]
+    },
+    "privacysetup": {
+      "privacyModes": [{"id": "pm", "name": "privacyMode", "fullPrivacy": false, "permanentFlightMode": false}],
+      "privacyGroups": [{"id": "pg", "name": "privacyGroup", "locationData": true, "personalData": true, "personalGps": true,
+        "pseudonymousGps": true, "personalUser": true, "personalVehicle": true, "basedOnConsentData": true,
+        "basedOnBalancedInterestData": true, "dormantMode": false, "dormantService": false, "permanentFlightMode": false}]
+    },
+    "onlinestate": {
+      "modemDevices": [{"id": "modem", "name": "modem", "networkConnectionState": "connected", "networkRegistrationState": "registered",
+        "networkTechnology": "LTE", "networkTechnologyGeneration": "gen4", "signalQuality": 80, "modemOperationState": "normal",
+        "networkProvider": "/onlinestate/networkProviders/np"}],
+      "networkProviders": [{"id": "np", "name": "EmuNet", "networkProviderName": "EmuNet", "mcc": 262, "mnc": 1}]
+    },
+    "wifi": {
+      "clientManagers": [{"id": "cm", "name": "clientManager", "state": "disconnected", "scanningStrategy": "auto"}],
+      "accessPointManagers": [{"id": "ap", "name": "accessPointManager", "ssid": "ID.4-Hotspot", "state": "off", "security": "wpa2", "operatingFrequency": "dualband", "numberOfConnectedClients": 0}],
+      "networks": [
+        {"id": "n-home", "name": "HomeNet", "ssid": "HomeNet", "rssi": -58, "security": "wpa2", "connected": "false", "metered": "no", "relationship": "known"},
+        {"id": "n-cafe", "name": "CafeGuest", "ssid": "CafeGuest", "rssi": -77, "security": "open", "connected": "false", "metered": "unknown", "relationship": "unknown"}],
+      "clients": []
+    },
+    "displaymanagement": {
+      "displays": [
+        {"id": "abt", "name": "abt", "width": 1560, "height": 700, "controlClient": "HMI"},
+        {"id": "kombi", "name": "kombi", "width": 1280, "height": 480, "controlClient": "ClusterHMI"}]
+    },
+    "softwareupdate": {
+      "updatecontainers": [{"id": "uc-1", "name": "SystemInfotainmentUpdate", "source": "online", "version": "H55.93.22", "description": "Infotainment software",
+        "installationSize": 1200000000, "category": "/softwareupdate/categories/cat-sys"}],
+      "categories": [{"id": "cat-sys", "name": "SystemInfotainmentUpdate", "availableMemory": 8000000000}],
+      "availableUcMetadata": [],
+      "installedUcMetadata": [{"id": "inst-1", "name": "SystemInfotainmentUpdate", "status": "installed", "installationDateTime": "2026-06-01T10:00:00"}]
+    },
+    "emulator": {
+      "controls": [
+        {"id": "c-units", "name": "units", "group": "System", "label": "Units", "kind": "select", "field": "units", "options": ["metric", "uk", "us"], "order": 60},
+        {"id": "c-online", "name": "online", "group": "System", "label": "Online (modem)", "kind": "toggle", "field": "online", "order": 61},
+        {"id": "c-user", "name": "activeUser", "group": "System", "label": "Active user", "kind": "select", "field": "activeUser", "options": ["Alex", "Sam", "Guest"], "order": 62},
+        {"id": "c-locdata", "name": "locationData", "group": "System", "label": "Privacy: location data allowed", "kind": "toggle", "field": "locationData", "order": 63}
+      ]
+    }
+  }
+}

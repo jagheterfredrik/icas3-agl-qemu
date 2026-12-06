@@ -1,0 +1,10 @@
+# QEMU: keep rsi-mockup's Time service at the current time (see qemu-clock.sh).
+[Unit]
+Description=QEMU clock for the HMI (rsi-mockup Time service)
+After=rsi-mockup.service
+BindsTo=rsi-mockup.service
+
+[Service]
+ExecStart=/usr/lib/qemu/qemu-clock.sh
+Restart=always
+RestartSec=2

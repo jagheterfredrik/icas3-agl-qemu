@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Refuse commits that would add firmware or anything built from it.
+# Enable with: git config core.hooksPath .githooks
+set -euo pipefail
+bad=0
+while IFS= read -r -d '' f; do
+  [[ -f "$f" ]] || continue
+  size=$(wc -c < "$f")
+  if (( size > 1048576 )); then echo "pre-commit: $f is over 1 MB"; bad=1; fi
+  magic=$(head -c 4 "$f" | od -An -tx1 | tr -d ' \n')
+  case "$magic" in
+    7f454c46) echo "pre-commit: $f is an ELF binary"; bad=1 ;;
+    3aff26ed) echo "pre-commit: $f is an Android sparse image"; bad=1 ;;
+    504b0304) echo "pre-commit: $f is a zip/jar"; bad=1 ;;
+  esac
+  if [[ $size -gt 1080 ]] && [[ "$(dd if="$f" bs=1 skip=1080 count=2 2>/dev/null | od -An -tx1 | tr -d ' \n')" == 53ef ]]; then
+    echo "pre-commit: $f is an ext2/3/4 image"; bad=1
+  fi
+done < <(git diff --cached --name-only --diff-filter=AM -z)
+exit $bad

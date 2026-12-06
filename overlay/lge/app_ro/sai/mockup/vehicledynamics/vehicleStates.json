@@ -1,0 +1,14 @@
+[
+    {
+        "id":"6d2c1c5e-6b8b-4c1e-9d0a-000000000011",
+        "name":"ignition",
+        "uri":"/vehicledynamics/vehicleStates/6d2c1c5e-6b8b-4c1e-9d0a-000000000011",
+        "switchValue":"ON"
+    },
+    {
+        "id":"6d2c1c5e-6b8b-4c1e-9d0a-000000000012",
+        "name":"keyContact",
+        "uri":"/vehicledynamics/vehicleStates/6d2c1c5e-6b8b-4c1e-9d0a-000000000012",
+        "switchValue":"ON"
+    }
+]

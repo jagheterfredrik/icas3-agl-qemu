@@ -1,0 +1,19 @@
+{
+  "services": {
+    "servicemanagement": {
+      "transactionTypes": [{"id": "tt-emu", "name": "TTWA-Emulator", "attachedOperations": [
+        {"name": "TTWA-Emulator.COEcho", "uniformResourceLocator": "/emulator/echo/"},
+        {"name": "TTWA-Emulator.default-outgoing", "uniformResourceLocator": "/emulator/echo/"}]}],
+      "services": [{"id": "svc-emu", "name": "emulator_v1", "type": ["webapp"], "baseUrl": "/emulator/echo/", "apnType": "internet", "operations": []}],
+      "connectionStates": [{"id": "cs", "name": "connectionState", "connectionState": "connected"}],
+      "serviceListSyncStates": [{"id": "sls", "name": "serviceListSyncState", "serviceListSynchronisation": true}]
+    },
+    "tokenmanagement": {
+      "accessTokens": [{"id": "at-echo", "name": "TTWA-Emulator.COEcho", "token": "emu-access-token", "statusCode": "ok", "errorMessage": ""}],
+      "userTokens": [{"id": "ut-alex", "name": "idk", "ssoid": "emu-idp-0001", "token": "emu-user-token", "statusCode": "ok", "errorMessage": ""}]
+    },
+    "emulator": {
+      "echo": []
+    }
+  }
+}

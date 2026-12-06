@@ -1,0 +1,206 @@
+{
+  "services": {
+    "ChargingManagementCore": {
+      "chargingPlugs": [
+        {"id": "plug-rr1", "name": "rearRight1", "type": "rearRight1", "plugType": "DcCombo2OrTyp2Ac",
+         "plugConnectionState": "disconnected", "infrastructureState": "notAvailable",
+         "plugLockState": "/ChargingManagementCore/switchControls/sc-plug-lock",
+         "flapLockState": "/ChargingManagementCore/switchControls/sc-flap-lock"}
+      ],
+      "chargingProcessInformation": [
+        {"id": "cpi", "name": "chargingProcessInformation", "type": "chargingProcessInformation",
+         "currentChargeState": "notReadyForCharging", "chargeType": "ac", "chargeMode": "immediatelyDefault",
+         "chargingScenario": "off", "activeTargetSoc": "targetSoc", "chargeTimeDisplay": "remainingChargeTimeComplete",
+         "profileChargeReason": null, "chargeBulkThreshold": 80,
+         "currentSoc": "/ChargingManagementCore/valueIndications/vi-soc",
+         "remainingChargeTimeBulk": "/ChargingManagementCore/valueIndications/vi-rt-bulk",
+         "remainingChargeTimeComplete": "/ChargingManagementCore/valueIndications/vi-rt-complete",
+         "remainingChargeTimeFull": "/ChargingManagementCore/valueIndications/vi-rt-full",
+         "remainingChargeTimeNav": "/ChargingManagementCore/valueIndications/vi-rt-nav",
+         "chargeEnergy": "/ChargingManagementCore/valueIndications/vi-energy",
+         "chargePower": "/ChargingManagementCore/valueIndications/vi-power",
+         "chargeRate": "/ChargingManagementCore/valueIndications/vi-rate",
+         "chargeTargetTime": "/ChargingManagementCore/valueIndications/vi-target-time",
+         "chargeTargetTimeOffset": "/ChargingManagementCore/valueIndications/vi-target-offset"}
+      ],
+      "immediateActions": [
+        {"id": "ia", "name": "immediateAction", "type": "immediateAction",
+         "startStopCharging": "/ChargingManagementCore/switchControls/sc-startstop"}
+      ],
+      "immediateChargingOptions": [
+        {"id": "ico", "name": "immediateChargingOption", "type": "immediateChargingOption",
+         "targetSoc": "/ChargingManagementCore/valueControls/vc-target-soc",
+         "navTargetSoc": "/ChargingManagementCore/valueControls/vc-nav-soc",
+         "targetRange": "/ChargingManagementCore/valueControls/vc-target-range",
+         "maxChargeCurrentAc": "/ChargingManagementCore/switchControls/sc-max-ac",
+         "autounlockAc": "/ChargingManagementCore/switchControls/sc-unlock-ac",
+         "autounlockDc": "/ChargingManagementCore/switchControls/sc-unlock-dc",
+         "chargeModeSelection": "/ChargingManagementCore/switchControls/sc-mode"}
+      ],
+      "batteryCareModes": [
+        {"id": "bcam", "name": "batteryCareMode", "bcamActivation": "/ChargingManagementCore/switchControls/sc-bcam",
+         "bcamScore": "/ChargingManagementCore/valueIndications/vi-bcam-score", "bcamScoreThreshold": 80.0}
+      ],
+      "bidirectionalChargingModes": [
+        {"id": "bidi", "name": "bidirectionalChargingMode", "information": "bidiAvailableNoProfile",
+         "operatingHours": "/ChargingManagementCore/valueIndications/vi-bidi-hours", "operatingHoursThreshold": 4000,
+         "amountOfEnergy": "/ChargingManagementCore/valueIndications/vi-bidi-energy", "amountOfEnergyThreshold": 10000,
+         "minSoc": "/ChargingManagementCore/valueControls/vc-bidi-min",
+         "maxSoc": "/ChargingManagementCore/valueControls/vc-bidi-max"}
+      ],
+      "notifications": [],
+      "views": [
+        {"id": "view-popup", "name": "chargingPopup", "type": "popup", "content": "nothing", "visibility": "noView"}
+      ],
+      "switchControls": [
+        {"id": "sc-plug-lock", "name": "rearRight1PlugLockState", "type": "rearRight1PlugLockState",
+         "switchValue": "unlocked", "switchValueConfiguration": ["locked", "unlocked"], "restrictionReason": null},
+        {"id": "sc-flap-lock", "name": "rearRight1FlapLockState", "type": "rearRight1FlapLockState",
+         "switchValue": "locked", "switchValueConfiguration": ["locked", "unlocked"], "restrictionReason": null},
+        {"id": "sc-startstop", "name": "startStopCharging", "type": "immediateActionStartStopCharging",
+         "switchValue": "noneOrImmediateActionStopped", "switchValueConfiguration": ["startImmediateCharging", "stopCharging"],
+         "restrictionReason": "noEnergySourceAvailable"},
+        {"id": "sc-max-ac", "name": "maxChargeCurrentAc", "type": "immediateChargingOptionsMaxChargeCurrentAc",
+         "switchValue": "maximum", "switchValueConfiguration": ["reduced", "maximum"], "restrictionReason": null},
+        {"id": "sc-unlock-ac", "name": "autounlockAc", "type": "immediateChargingOptionsAutounlockAc",
+         "switchValue": "off", "switchValueConfiguration": ["off", "permanent", "once"], "restrictionReason": null},
+        {"id": "sc-unlock-dc", "name": "autounlockDc", "type": "immediateChargingOptionsAutounlockDc",
+         "switchValue": "permanent", "switchValueConfiguration": ["off", "permanent", "once"], "restrictionReason": null},
+        {"id": "sc-mode", "name": "chargeModeSelection", "type": "immediateChargingOptionsChargeModeSelection",
+         "switchValue": "immediateCharging",
+         "switchValueConfiguration": ["immediateCharging", "timerCharging", "timerChargingClimatization", "preferredChargingTimes"],
+         "restrictionReason": null},
+        {"id": "sc-bcam", "name": "bcamActivation", "type": "batteryCareModesBcamActivation",
+         "switchValue": "deactivated", "switchValueConfiguration": ["activated", "deactivated"], "restrictionReason": null}
+      ],
+      "valueControls": [
+        {"id": "vc-target-soc", "name": "targetSoc", "type": "immediateChargingOptionsTargetSoc",
+         "currentValue": 80, "minValue": 50, "maxValue": 100, "resolution": 10, "unitPercent": "percent", "restrictionReason": null},
+        {"id": "vc-nav-soc", "name": "navTargetSoc", "type": "immediateChargingOptionsNavTargetSoc",
+         "currentValue": 80, "minValue": 10, "maxValue": 100, "resolution": 5, "unitPercent": "percent", "restrictionReason": null},
+        {"id": "vc-target-range", "name": "targetRange", "type": "immediateChargingOptionsTargetRange",
+         "currentValue": 300, "minValue": 0, "maxValue": 1500, "resolution": 10, "unitDistance": "km",
+         "specialState": "off", "specialStateConfiguration": ["off"], "restrictionReason": null},
+        {"id": "vc-bidi-min", "name": "bidiMinSoc", "type": "bidirectionalChargingModesMinSoc",
+         "currentValue": 30, "minValue": 20, "maxValue": 50, "resolution": 5, "unitPercent": "percent", "restrictionReason": null},
+        {"id": "vc-bidi-max", "name": "bidiMaxSoc", "type": "bidirectionalChargingModesMaxSoc",
+         "currentValue": 80, "minValue": 50, "maxValue": 100, "resolution": 5, "unitPercent": "percent", "restrictionReason": null}
+      ],
+      "valueIndications": [
+        {"id": "vi-soc", "name": "currentSoc", "type": "chargingProcessInformationCurrentSoc",
+         "currentValue": 74, "minValue": 0, "maxValue": 100, "unitPercent": "percent", "restrictionReason": null},
+        {"id": "vi-rt-bulk", "name": "remainingChargeTimeBulk", "type": "chargingProcessInformationRemainingChargeTimeBulk",
+         "currentValue": 0, "minValue": 0, "maxValue": 3000, "unitTime": "min", "restrictionReason": "invalid"},
+        {"id": "vi-rt-complete", "name": "remainingChargeTimeComplete", "type": "chargingProcessInformationRemainingChargeTimeComplete",
+         "currentValue": 0, "minValue": 0, "maxValue": 3000, "unitTime": "min", "restrictionReason": "invalid"},
+        {"id": "vi-rt-full", "name": "remainingChargeTimeFull", "type": "chargingProcessInformationRemainingChargeTimeFull",
+         "currentValue": 0, "minValue": 0, "maxValue": 3000, "unitTime": "min", "restrictionReason": "invalid"},
+        {"id": "vi-rt-nav", "name": "remainingChargeTimeNav", "type": "chargingProcessInformationRemainingChargeTimeNav",
+         "currentValue": 0, "minValue": 0, "maxValue": 3000, "unitTime": "min", "restrictionReason": "invalid"},
+        {"id": "vi-energy", "name": "chargeEnergy", "type": "chargingProcessInformationChargeEnergy",
+         "currentValue": 0, "unitEnergy": "kWh", "restrictionReason": null},
+        {"id": "vi-power", "name": "chargePower", "type": "chargingProcessInformationChargePower",
+         "currentValue": 0, "minValue": 0, "maxValue": 175, "unitPower": "kW", "restrictionReason": null},
+        {"id": "vi-rate", "name": "chargeRate", "type": "chargingProcessInformationChargeRate",
+         "currentValue": 0, "unitSpeed": "kmPerHour", "restrictionReason": null},
+        {"id": "vi-target-time", "name": "chargeTargetTime", "type": "chargingProcessInformationChargeTargetTime",
+         "currentTimeDateValue": null, "restrictionReason": "invalid"},
+        {"id": "vi-target-offset", "name": "chargeTargetTimeOffset", "type": "chargingProcessInformationChargeTargetTimeOffset",
+         "currentValue": 0, "unitTime": "min", "restrictionReason": "invalid"},
+        {"id": "vi-bcam-score", "name": "bcamScore", "type": "batteryCareModesBcamScore",
+         "currentValue": 87, "minValue": 0, "maxValue": 100, "unitPercent": "percent", "restrictionReason": null},
+        {"id": "vi-bidi-hours", "name": "operatingHours", "type": "bidirectionalChargingModesOperatingHours",
+         "currentValue": 12, "unitTime": "h", "restrictionReason": null},
+        {"id": "vi-bidi-energy", "name": "amountOfEnergy", "type": "bidirectionalChargingModesAmountOfEnergy",
+         "currentValue": 48.6, "unitEnergy": "kWh", "restrictionReason": null}
+      ]
+    },
+    "ChargingManagementExtended": {
+      "settings": [
+        {"id": "settings", "name": "settings", "activeProfile": "/ChargingManagementExtended/chargingProfiles/prof-home"}
+      ],
+      "chargingProfiles": [
+        {"id": "prof-home", "name": "Home", "customName": "Home", "gpsPosition": "52.4227;10.7865;0",
+         "postalAddress": "Berliner Ring 2, 38440 Wolfsburg",
+         "isOwnCurrentUsed": false, "isPreferredChargingUsed": true, "isExternalServiceUsed": false, "isSmartChargingUsed": false,
+         "chargingTimer": ["/ChargingManagementExtended/chargingTimers/t1", "/ChargingManagementExtended/chargingTimers/t2",
+                           "/ChargingManagementExtended/chargingTimers/t3"],
+         "preferredChargingTime": ["/ChargingManagementExtended/preferredChargingTimes/pt-home"],
+         "targetSoc": "/ChargingManagementExtended/valueControls/vc-home-tsoc",
+         "minSoc": "/ChargingManagementExtended/valueControls/vc-home-min",
+         "maxChargeCurrent": "/ChargingManagementExtended/switchControls/sc-home-cur",
+         "autounlockAc": "/ChargingManagementExtended/switchControls/sc-home-unlock",
+         "restrictionReason": "none"},
+        {"id": "prof-work", "name": "Work", "customName": "Work", "gpsPosition": "52.4319;10.7972;0",
+         "postalAddress": "Major-Hirst-Straße 11, 38442 Wolfsburg",
+         "isOwnCurrentUsed": false, "isPreferredChargingUsed": false, "isExternalServiceUsed": false, "isSmartChargingUsed": false,
+         "chargingTimer": ["/ChargingManagementExtended/chargingTimers/tw1"],
+         "preferredChargingTime": ["/ChargingManagementExtended/preferredChargingTimes/pt-work"],
+         "targetSoc": "/ChargingManagementExtended/valueControls/vc-work-tsoc",
+         "minSoc": "/ChargingManagementExtended/valueControls/vc-work-min",
+         "maxChargeCurrent": "/ChargingManagementExtended/switchControls/sc-work-cur",
+         "autounlockAc": "/ChargingManagementExtended/switchControls/sc-work-unlock",
+         "restrictionReason": "none"}
+      ],
+      "chargingTimers": [
+        {"id": "t1", "name": "timer1", "departureTime": "07:30:00.000+02:00", "departureDate": "2026-10-26",
+         "isCyclic": true, "cyclicWeekdays": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+         "isTimerActivated": true, "isChargingOptionActivated": true, "isClimatingOptionActivated": true,
+         "restrictionReason": "none", "targetSoc": "/ChargingManagementExtended/valueControls/vc-t1-soc"},
+        {"id": "t2", "name": "timer2", "departureTime": "09:00:00.000+02:00", "departureDate": "2026-10-31",
+         "isCyclic": true, "cyclicWeekdays": ["saturday", "sunday"],
+         "isTimerActivated": false, "isChargingOptionActivated": true, "isClimatingOptionActivated": false,
+         "restrictionReason": "none", "targetSoc": "/ChargingManagementExtended/valueControls/vc-t2-soc"},
+        {"id": "t3", "name": "timer3", "departureTime": "06:15:00.000+01:00", "departureDate": "2026-11-02",
+         "isCyclic": false, "cyclicWeekdays": [],
+         "isTimerActivated": false, "isChargingOptionActivated": true, "isClimatingOptionActivated": true,
+         "restrictionReason": "none", "targetSoc": "/ChargingManagementExtended/valueControls/vc-t3-soc"},
+        {"id": "tw1", "name": "timer1", "departureTime": "17:00:00.000+02:00", "departureDate": "2026-10-26",
+         "isCyclic": true, "cyclicWeekdays": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+         "isTimerActivated": false, "isChargingOptionActivated": true, "isClimatingOptionActivated": false,
+         "restrictionReason": "none", "targetSoc": "/ChargingManagementExtended/valueControls/vc-tw1-soc"}
+      ],
+      "nextChargingTimers": [
+        {"id": "next", "name": "nextChargingTimer", "nextChargingTimer": "/ChargingManagementExtended/chargingTimers/t1",
+         "skipTimerState": "/ChargingManagementExtended/switchControls/sc-skip", "targetReachable": "reachable"}
+      ],
+      "preferredChargingTimes": [
+        {"id": "pt-home", "name": "preferredChargingTime1", "isActivated": true,
+         "startTime": "22:00:00.000+02:00", "endTime": "06:00:00.000+02:00"},
+        {"id": "pt-work", "name": "preferredChargingTime1", "isActivated": false,
+         "startTime": "09:00:00.000+02:00", "endTime": "16:00:00.000+02:00"}
+      ],
+      "resetToFactoryData": [
+        {"id": "reset", "name": "resetToFactoryData", "resetToFactoryData": "notOrigin"}
+      ],
+      "switchControls": [
+        {"id": "sc-home-cur", "name": "maxChargeCurrent", "switchValue": "max", "switchValueConfiguration": ["reduced", "max"], "restrictionReason": "none"},
+        {"id": "sc-home-unlock", "name": "autounlockAc", "switchValue": "off", "switchValueConfiguration": ["off", "onPermanent", "onOnce"], "restrictionReason": "none"},
+        {"id": "sc-work-cur", "name": "maxChargeCurrent", "switchValue": "reduced", "switchValueConfiguration": ["reduced", "max"], "restrictionReason": "none"},
+        {"id": "sc-work-unlock", "name": "autounlockAc", "switchValue": "onPermanent", "switchValueConfiguration": ["off", "onPermanent", "onOnce"], "restrictionReason": "none"},
+        {"id": "sc-skip", "name": "skipTimerState", "switchValue": "timerActive", "switchValueConfiguration": ["timerActive", "timerSkipped"], "restrictionReason": "none"}
+      ],
+      "valueControls": [
+        {"id": "vc-home-tsoc", "name": "targetSoc", "currentValue": 80, "minValue": 50, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-home-min", "name": "minSoc", "currentValue": 20, "minValue": 0, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-work-tsoc", "name": "targetSoc", "currentValue": 100, "minValue": 50, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-work-min", "name": "minSoc", "currentValue": 0, "minValue": 0, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-t1-soc", "name": "targetSoc", "currentValue": 80, "minValue": 50, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-t2-soc", "name": "targetSoc", "currentValue": 90, "minValue": 50, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-t3-soc", "name": "targetSoc", "currentValue": 100, "minValue": 50, "maxValue": 100, "resolution": 10, "restrictionReason": "none"},
+        {"id": "vc-tw1-soc", "name": "targetSoc", "currentValue": 80, "minValue": 50, "maxValue": 100, "resolution": 10, "restrictionReason": "none"}
+      ]
+    },
+    "emulator": {
+      "controls": [
+        {"id": "c-chg-plug", "name": "plugged", "group": "Charging", "label": "Cable plugged in", "kind": "toggle", "field": "plugged", "order": 50},
+        {"id": "c-chg-on", "name": "charging", "group": "Charging", "label": "Charging", "kind": "toggle", "field": "charging", "order": 51},
+        {"id": "c-chg-type", "name": "chargeType", "group": "Charging", "label": "Charger", "kind": "select", "field": "chargeType", "options": ["ac", "dc"], "order": 52},
+        {"id": "c-chg-kw", "name": "chargerKw", "group": "Charging", "label": "Charger max power", "kind": "slider", "field": "chargerKw", "min": 2, "max": 175, "step": 1, "unit": "kW", "order": 53},
+        {"id": "c-chg-pwr", "name": "chargePower", "group": "Charging", "label": "Charge power", "kind": "readout", "field": "chargePower", "unit": "kW", "order": 54},
+        {"id": "c-chg-soc", "name": "soc", "group": "Charging", "label": "Battery SoC", "kind": "slider", "field": "soc", "min": 0, "max": 100, "step": 1, "unit": "%", "order": 55},
+        {"id": "c-chg-fault", "name": "chargingFault", "group": "Charging", "label": "Charging fault", "kind": "button", "action": "chargingFault", "buttonLabel": "Trigger", "order": 56}
+      ]
+    }
+  }
+}
