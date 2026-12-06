@@ -57,6 +57,7 @@ CMDLINE="$CMDLINE ${APPEND_EXTRA:-}"
 command -v qemu-system-aarch64 >/dev/null || { echo "qemu-system-aarch64 missing"; exit 1; }
 command -v dtc >/dev/null || { echo "dtc missing (brew install dtc / apt install device-tree-compiler)"; exit 1; }
 
+# shellcheck disable=SC2054  # the commas are part of QEMU option values
 if [[ $ACCEL == hvf || $ACCEL == kvm ]]; then
   MACHINE=(-M virt,gic-version=3 -accel "$ACCEL" -cpu host)
 else

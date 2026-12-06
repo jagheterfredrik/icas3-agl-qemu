@@ -1,4 +1,5 @@
 # Shared settings for the AGL-in-QEMU scripts. Sourced, not executed.
+# shellcheck shell=bash disable=SC2034  # variables are used by the scripts that source this
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
